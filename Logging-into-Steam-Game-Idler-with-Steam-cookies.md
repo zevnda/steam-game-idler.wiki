@@ -22,5 +22,7 @@
    - Open Steam Game Idler and click ok the `Settings` button.
    - Paste your credentials in to the appropriate text fields and click `Save`.
 
+![image](https://github.com/user-attachments/assets/dd34c7e7-14b8-4a9b-ac73-95d89d37c6fc)
+
 5. **Verify Success:**
-   - Once you click `Save` you should see either a `success` or `failure` message appear.
+   - Once you click `Save` you should see either a `success` message appear.
