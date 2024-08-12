@@ -26,3 +26,4 @@
 
 5. **Verify Success:**
    - Once you click `Save` you should see either a `success` message appear.
+     *If you do not get a success message, confirm your credentials and retry the steps*
