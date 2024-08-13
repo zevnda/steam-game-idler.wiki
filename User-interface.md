@@ -52,4 +52,4 @@ Within the dashboard you will see all of the following:
       - Your custom settings will not be deleted
 
 ## Main window
-The main window is where content is updated and displayed when you switch between screen in the `Sidebar`. A lot of what is displayed here is covered in the [Features]() section of this Wiki
+The main window is where content is updated and displayed when you switch between screen in the `Sidebar`. A lot of what is displayed here is covered in the [Features](https://github.com/probablyraging/steam-game-idler/wiki/Features) section of this Wiki
