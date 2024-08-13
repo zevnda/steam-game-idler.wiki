@@ -9,10 +9,9 @@
   - [Header](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#header)
   - [Sidebar](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#sidebar)
   - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#main-window)
-
-### Features
-- Game idler
-- Achievement unlocker
+- Features
+  - Game idler
+  - Achievement unlocker
 
 ### Settings
 - [Steam credentials](https://github.com/probablyraging/steam-game-idler/wiki/Steam-credentials)
