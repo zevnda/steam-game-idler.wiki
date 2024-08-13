@@ -66,7 +66,7 @@
    - Press `F12` to open Developer Tools
    - Navigate to `Application` _(or `Storage`)_
    - Under `Cookies`, select the Steam Community website
-   - Locate the cookie **values** for `sessionid` and `steamLoginSecure`
+   - Locate the `values` for both `sessionid` and `steamLoginSecure`
 
 3. **Add Credentials to Steam Game Idler:**
    - Open Steam Game Idler and click on the `Settings` icon
