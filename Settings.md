@@ -55,7 +55,7 @@
 > Do not share these credentials with anyone
 
 > [!Note]
-> If you do not plan to use the 'Card Farming' feature in Steam Game Idler, you can skip these steps
+> If you do not plan to use the 'Card Farming' feature you can skip these steps
 
 ## Steps
 1. **Log In to Steam Community Website:**
