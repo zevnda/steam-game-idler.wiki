@@ -47,7 +47,7 @@ Within the dashboard you will see all of the following:
 5. **Sign out button:**
    - Click to sign out from the current Steam profile. This will also delete any locally stored information about the profile such as;
       - User summary including `Profile name`, `ID64`, and `Avatar`
-      - Steam credentials for the Card Farming if you've supplied them
+      - Steam credentials if you've supplied them
       - Cached games list
 
 ## Main window
