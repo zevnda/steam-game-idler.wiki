@@ -49,6 +49,7 @@ Within the dashboard you will see all of the following:
       - User summary including `Profile name`, `ID64`, and `Avatar`
       - Steam credentials if you've supplied them
       - Cached games list
+      - Your custom settings will not be deleted
 
 ## Main window
 The main window is where content is updated and displayed when you switch between screen in the `Sidebar`. A lot of what is displayed here is covered in the [Features]() section of this Wiki
