@@ -19,11 +19,11 @@
 ![image](https://github.com/user-attachments/assets/885564eb-6c12-476d-beea-e9c6203e05f8)
 
 3. **Add Credentials to Steam Game Idler:**
-   - Open Steam Game Idler and click ok the `Settings` button.
-   - Paste your credentials in to the appropriate text fields and click `Save`.
+   - Open Steam Game Idler and click on the `Settings` icon.
+   - Paste your credentials in to the appropriate fields and click `Save`.
 
 ![image](https://github.com/user-attachments/assets/dd34c7e7-14b8-4a9b-ac73-95d89d37c6fc)
 
 5. **Verify Success:**
-   - Once you click `Save` you should see either a `success` message appear.  
+   - Once you click `Save` you should see a `Logged in as [Steam username]` message appear.  
      *If you do not get a success message, confirm your credentials and retry the steps*
