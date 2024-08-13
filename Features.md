@@ -12,7 +12,7 @@ These features are identical across both the Game Idler and Achievement Unlocker
    - Allows you to sort your the game's list in a few different ways
    - Change the sort type to `Favorites` to view the games you have favorited
 
-## Game idler screen
+## Game idler
 The game idler screen shows you the available games list for the Steam account you are currently signed in as. From here you are able to manually idle one or more games _(approx. 30 games consecutively)_, or start the automated 'Card idling' feature, as well as add games to you favorites list.
 
 1. **Game banner image:**
@@ -22,7 +22,7 @@ The game idler screen shows you the available games list for the Steam account y
    - This will begin the Automated Card Farming feature
    - You can change the setting on the setting screen
 
-## Achievement unlocker screen
+## Achievement unlocker
 The achievement unlocker screen shows you the available games list for the Steam account you are currently signed in as. Clicking on a game's banner image will take you to that game's achievement unlocker screen where you are able to manually unlock achievements for that game, or you can start the automated 'Achievement Unlocker' feature, as well as add games to you favorites list
 
 1. **Game banner image:**
