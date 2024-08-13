@@ -14,12 +14,41 @@ When you first run Steam Game Idler you will be greeted by a sort of "sign in sc
 Once you have signed in you will be placed on the dashboard. This is the main page of Steam Game Idler and this is where you will navigate the dashboard. 
 
 Within the dashboard you will see all of the following:
-1. **Header**
-2. **Sidebar**
-3. **Main window**
+1. **[Header](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#header)**
+2. **[Sidebar](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#sidebar)**
+3. **[Main window](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#main-window)**
 
 ## Header
+1. **Search bar:**
+   - Use the search bar to search for a Steam game in your library by game its title
+
+2. **Theme switch:**
+   - Switch between `dark`, `light`, and `system` modes
+
+3. **Steam information:**
+   - This area displays the `Profile name`, `ID64`, and `Avatar` of the currently signed in Steam account
+
+4. **Window controls**
+   - Standard `minimiz`, `maximize`, and `close` buttons
 
 ## Sidebar
+1. **Logo:**
+   - This is the Steam Game Idler logo
+
+2. **Game idler button:**
+   - Click to navigate to the Game Idler tab
+
+3. **Achievement unlocker button:**
+   - Click to navigate to the Achievement Unlocker tab
+
+4. **Settings button:**
+   - Click to navigate to the Settings menu
+
+5. **Sign out button:**
+   - Click to sign out from the current Steam profile. This will also delete any locally stored information about the profile such as;
+      - User summary including `Profile name`, `ID64`, and `Avatar`
+      - Steam credentials for the Card Farming if you've supplied them
+      - Cached games list
 
 ## Main window
+The main window is where content is updated and displayed when you switch between screen in the `Sidebar`. A lot of what is displayed here is covered in the [Features]() section of this Wiki
