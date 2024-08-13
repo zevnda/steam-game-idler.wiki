@@ -1,7 +1,5 @@
 ## Login screen
-When you first run Steam Game Idler you will be greeted by a sort of "sign in screen", although you do not actually have to give your personal Steam credentials here. All you need is your publicly available **Steam custom URL name** or **ID64**
-
-This is needed in order to pull your Steam game library from the Steam API
+When you first run Steam Game Idler you will be greeted by a sort of "sign in screen" All you need is your publicly available **Steam custom URL name** or **ID64**, this is needed in order to pull your Steam game library from the Steam API
 
 1. **Steam profile name:**
    - To find your Steam profile navigate to your Steam profile and click on 'Edit Profile'
@@ -13,7 +11,7 @@ This is needed in order to pull your Steam game library from the Steam API
    - The url should look something like this `https://steamcommunity.com/profiles/76561198158912649` where `76561198158912649` is your ID64. This will be what you use to sign in to Steam Game Idler with
 
 ## Dashboard
-Once you have signed in you will be placed on the dashboard. This is the main page of Steam Game Idler and this is where you will navigate the dashboard. 
+Once you have signed in you will be placed on the dashboard. This is the main page of Steam Game Idler and this is where you will navigate the dashboard 
 
 Within the dashboard you will see all of the following:
 1. **[Header](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#header)**
