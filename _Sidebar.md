@@ -1,6 +1,3 @@
-> [!Note]
-> Steam Game Idler is often refferred to as '**SGI**' throughout this Wiki
-
 ### Table of contents
 
 - [Download and install](https://github.com/probablyraging/steam-game-idler/wiki/Download-and-install)
