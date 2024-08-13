@@ -8,5 +8,5 @@
   - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#main-window)
 - [Features](https://github.com/probablyraging/steam-game-idler/wiki/Features)
 
-### Options
+### Settings
 - [Steam credentials for Card Farming](https://github.com/probablyraging/steam-game-idler/wiki/Steam-credentials-for-Card-Farming) *(optional)*
