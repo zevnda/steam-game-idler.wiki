@@ -2,6 +2,7 @@
 
 ### Getting started
 - [Download and install](https://github.com/probablyraging/steam-game-idler/wiki/Download-and-install)
+- [Interface and features]()
 
 ### Setup
 - [Logging into Steam Game Idler with Steam cookies](https://github.com/probablyraging/steam-game-idler/wiki/Logging-into-Steam-Game-Idler-with-Steam-cookies) *(optional)*
