@@ -11,4 +11,4 @@ Getting started
 - [Feature](https://github.com/probablyraging/steam-game-idler/wiki/Features)
 
 Options
-- [Steam credentials for Card Farming](https://github.com/probablyraging/steam-game-idler/wiki/Logging-into-Steam-Game-Idler-with-Steam-cookies)
+- [Steam credentials for Card Farming](https://github.com/probablyraging/steam-game-idler/wiki/Steam-credentials-for-Card-Farming)
