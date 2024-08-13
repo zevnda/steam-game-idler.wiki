@@ -1,6 +1,8 @@
 ## Login screen
 When you first run Steam Game Idler you will be greeted by a sort of "sign in screen", although you do not actually have to give your personal Steam credentials here. All you need is your publicly available **Steam custom URL name** or **ID64**
 
+This is needed in order to pull your Steam game library from the Steam API
+
 1. **Steam profile name:**
    - To find your Steam profile navigate to your Steam profile and click on 'Edit Profile'
    - In the 'General' tab you will see an option for `Custom URL`. If you have set a custom URL before, this will be what you use to sign into Steam Game Idler with
