@@ -10,7 +10,9 @@ Getting started
   - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#main-window)
 - [Feature](https://github.com/probablyraging/steam-game-idler/wiki/Features)
 
-Settings
-- Card farming
-  - [Steam credentials](https://github.com/probablyraging/steam-game-idler/wiki/Steam-credentials)
-  - [Options](https://github.com/probablyraging/steam-game-idler/wiki/Options:-Card-farming)
+- Settings
+  - Card farming
+    - [Steam credentials](https://github.com/probablyraging/steam-game-idler/wiki/Steam-credentials)
+    - [Options](https://github.com/probablyraging/steam-game-idler/wiki/Options:-Card-farming)
+  - Achievement unlocker
+    - Options
