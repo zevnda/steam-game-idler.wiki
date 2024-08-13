@@ -8,7 +8,6 @@ Getting started
   - [Header](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#header)
   - [Sidebar](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#sidebar)
   - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#main-window)
-- [Feature](https://github.com/probablyraging/steam-game-idler/wiki/Features)
 
 Features
 
