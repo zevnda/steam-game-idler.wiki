@@ -15,6 +15,6 @@
   - Game idler
   - Achievement unlocker
 - [Settings](https://github.com/probablyraging/steam-game-idler/wiki/Settings)
-  - [Steam credentials](https://github.com/probablyraging/steam-game-idler/wiki/Steam-credentials)
-  - [Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Options:-Card-farming)
-  - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Options:-Achievement-unlocker)
+  - [Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Settings#card-farming)
+  - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Settings#achievement-unlocker)
+  - [Steam credentials](https://github.com/probablyraging/steam-game-idler/wiki/Settings#steam-credentials)
