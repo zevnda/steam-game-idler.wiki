@@ -1,5 +1,5 @@
 ## Main window
-These features are identical across both the Game Idler and Achievement Unlocker screen. Check [Game idler screen](https://github.com/probablyraging/steam-game-idler/wiki/Features#Game-idler-screen) and [Achievement unlocker screen](https://github.com/probablyraging/steam-game-idler/wiki/Features#Achievement-unlocker-screen) for their individual features
+These features are identical across both the Game Idler and Achievement Unlocker screen. Check [Game idler](https://github.com/probablyraging/steam-game-idler/wiki/Features#Game-idler) and [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Features#Achievement-unlocker) for their individual features
 
 1. **Games list:**
    - Each game has it own 'game card' which consists of a game banner image, the game's name, and a drop down menu
