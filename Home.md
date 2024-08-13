@@ -10,7 +10,7 @@
   - [Sidebar](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#sidebar)
   - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#main-window)
 
-## Features
+### Features
 - Game idler
 - Achievement unlocker
 
