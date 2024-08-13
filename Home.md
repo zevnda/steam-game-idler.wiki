@@ -5,5 +5,5 @@
 - [User interface](https://github.com/probablyraging/steam-game-idler/wiki/User-interface)
 - [Features](https://github.com/probablyraging/steam-game-idler/wiki/Features)
 
-### Setup
-- [Logging into Steam Game Idler with Steam cookies](https://github.com/probablyraging/steam-game-idler/wiki/Logging-into-Steam-Game-Idler-with-Steam-cookies) *(optional)*
+### Options
+- [Steam credentials for Card Farming](https://github.com/probablyraging/steam-game-idler/wiki/Logging-into-Steam-Game-Idler-with-Steam-cookies) *(optional)*
