@@ -1,4 +1,4 @@
-[Home](https://github.com/probablyraging/steam-game-idler/wiki/Steam-Game-Idler-wiki)
+[Home](https://github.com/probablyraging/steam-game-idler/wiki)
 
 Getting started
 - [Download and install](https://github.com/probablyraging/steam-game-idler/wiki/Download-and-install)
