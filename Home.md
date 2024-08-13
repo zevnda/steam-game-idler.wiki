@@ -13,8 +13,8 @@
 
 - [Features](https://github.com/probablyraging/steam-game-idler/wiki/Features)
   - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/Features#main-window)
-  - [Game idler](https://github.com/probablyraging/steam-game-idler/wiki/Features#game-idler-screen)
-  - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Features#achievement-unlocker-screen)
+  - [Game idler](https://github.com/probablyraging/steam-game-idler/wiki/Features#game-idler)
+  - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Features#achievement-unlocker)
 
 - [Settings](https://github.com/probablyraging/steam-game-idler/wiki/Settings)
   - [Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Settings#card-farming)
