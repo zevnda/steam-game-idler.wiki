@@ -1,0 +1,9 @@
+[Home](https://github.com/probablyraging/steam-game-idler/wiki)
+
+Getting started
+- [Download and install](https://github.com/probablyraging/steam-game-idler/wiki/Download-and-install)
+- [User interface](https://github.com/probablyraging/steam-game-idler/wiki/User-interface)
+- [Feature](https://github.com/probablyraging/steam-game-idler/wiki/Features)
+
+Options
+- [Steam credentials for Card Farming](https://github.com/probablyraging/steam-game-idler/wiki/Logging-into-Steam-Game-Idler-with-Steam-cookies)
