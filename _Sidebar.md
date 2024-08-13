@@ -1,6 +1,8 @@
-[Home](https://github.com/probablyraging/steam-game-idler/wiki)
+> [!Note]
+> Steam Game Idler is often refferred to as '**SGI**' throughout this Wiki
 
-Getting started
+### Table of contents
+
 - [Download and install](https://github.com/probablyraging/steam-game-idler/wiki/Download-and-install)
 - [User interface](https://github.com/probablyraging/steam-game-idler/wiki/User-interface)
   - [Login screen](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#login-screen)
@@ -9,9 +11,12 @@ Getting started
   - [Sidebar](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#sidebar)
   - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#main-window)
 
-Features
+- [Features](https://github.com/probablyraging/steam-game-idler/wiki/Features)
+  - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/Features#main-window)
+  - [Game idler](https://github.com/probablyraging/steam-game-idler/wiki/Features#game-idler)
+  - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Features#achievement-unlocker)
 
-Settings
-  - [Steam credentials](https://github.com/probablyraging/steam-game-idler/wiki/Steam-credentials)
-  - [Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Options:-Card-farming)
-  - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Options:-Achievement-unlocker)
+- [Settings](https://github.com/probablyraging/steam-game-idler/wiki/Settings)
+  - [Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Settings#card-farming)
+  - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Settings#achievement-unlocker)
+  - [Steam credentials](https://github.com/probablyraging/steam-game-idler/wiki/Settings#steam-credentials)
