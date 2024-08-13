@@ -9,5 +9,5 @@
 - [Features](https://github.com/probablyraging/steam-game-idler/wiki/Features)
 
 ### Settings
-- Card Farming
+- Card farming
   - [Steam credentials](https://github.com/probablyraging/steam-game-idler/wiki/Steam-credentials)
