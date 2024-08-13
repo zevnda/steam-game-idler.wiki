@@ -59,19 +59,19 @@
 
 ## Steps
 1. **Log In to Steam Community Website:**
-   - Open your web browser and log in to the official [Steam Community](https://steamcommunity.com/) website with the account you plan to farm trading cards on.  
+   - Open your web browser and log in to the official [Steam Community](https://steamcommunity.com/) website with the account you plan to farm trading cards on   
      *(Note: Steam Store cookies do not work for this process)*
 
 2. **Find Your Steam Cookies:**
-   - Press `F12` to open Developer Tools.
-   - Navigate to `Application` _(or `Storage`)_.
-   - Under `Cookies`, select the Steam Community website.
-   - Locate the cookie **values** for `sessionid` and `steamLoginSecure`.
+   - Press `F12` to open Developer Tools
+   - Navigate to `Application` _(or `Storage`)_
+   - Under `Cookies`, select the Steam Community website
+   - Locate the cookie **values** for `sessionid` and `steamLoginSecure`
 
 3. **Add Credentials to Steam Game Idler:**
-   - Open Steam Game Idler and click on the `Settings` icon.
-   - Paste your credentials in to the appropriate fields and click `Save`.
+   - Open Steam Game Idler and click on the `Settings` icon
+   - Paste your credentials in to the appropriate fields and click `Save`
 
 5. **Verify Success:**
-   - Once you click `Save` you should see a `Logged in as [Steam username]` message appear.  
+   - Once you click `Save` you should see a `Logged in as [Steam username]` message appear. 
      *If you do not get a success message, confirm your credentials and retry the steps*
