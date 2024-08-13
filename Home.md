@@ -14,4 +14,6 @@
 ### Settings
 - Card farming
   - [Steam credentials](https://github.com/probablyraging/steam-game-idler/wiki/Steam-credentials)
-  - [Options: Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Options:-Card-farming)
+  - [Options](https://github.com/probablyraging/steam-game-idler/wiki/Options:-Card-farming)
+- Achievement unlocker
+  - Options
