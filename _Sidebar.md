@@ -1,3 +1,6 @@
+> [!Note]
+> Steam Game Idler is often refferred to as '**SGI**' throughout this Wiki
+
 ### Table of contents
 
 - [Download and install](https://github.com/probablyraging/steam-game-idler/wiki/Download-and-install)
@@ -12,6 +15,10 @@
   - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/Features#main-window)
   - [Game idler](https://github.com/probablyraging/steam-game-idler/wiki/Features#game-idler)
   - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Features#achievement-unlocker)
+
+- [Automated features](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features)
+  - [Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features#card-farming)
+  - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features#achievement-unlocker)
 
 - [Settings](https://github.com/probablyraging/steam-game-idler/wiki/Settings)
   - [Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Settings#card-farming)
