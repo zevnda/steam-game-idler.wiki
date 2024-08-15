@@ -14,6 +14,9 @@
    - This will determine how often SGI will unlock a new achievement *(in minutes)*
    - Disbled when `Random intervals` is `enabled`
 
+# Logs
+This will display logs regarding certain features of SGI, such as setting changes, tasks performed during automation, and errors. If you have any issues while using SGI, check these logs as it may display information regarding the issue
+
 # Steam credentials
 
 > [!Warning]
