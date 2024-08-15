@@ -1,6 +1,3 @@
-> [!Note]
-> Steam Game Idler is often refferred to as '**SGI**' throughout this Wiki
-
 ### Table of contents
 
 - [Download and install](https://github.com/probablyraging/steam-game-idler/wiki/Download-and-install)
@@ -12,6 +9,7 @@
   - [Header](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#header)
   - [Sidebar](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#sidebar)
   - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#main-window)
+  - [Screenshots](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#screenshots)
 
 - [Features](https://github.com/probablyraging/steam-game-idler/wiki/Features)
   - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/Features#main-window)
