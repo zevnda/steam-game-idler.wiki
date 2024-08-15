@@ -2,6 +2,7 @@
 When you first run SGI you will be greeted by a sort of "sign in screen" All you need is your publicly available **Steam custom URL name** or **ID64**, this is needed in order to pull your Steam game library from the Steam API
 
 1. **Steam profile name:**
+   - For example `probablyraging`
    - To find your Steam profile navigate to your Steam profile and click on 'Edit Profile'
    - In the 'General' tab you will see an option for `Custom URL`. If you have set a custom URL before, this will be what you use to sign into SGI with
 
