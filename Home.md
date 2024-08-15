@@ -16,7 +16,9 @@
   - [Game idler](https://github.com/probablyraging/steam-game-idler/wiki/Features#game-idler)
   - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Features#achievement-unlocker)
 
-- [Automated features](https://github.com/probablyraging/steam-game-idler/wiki/Features#automated-features)
+- [Automated features](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features)
+  - [Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features#card-farming)
+  - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features#achievement-unlocker)
 
 - [Settings](https://github.com/probablyraging/steam-game-idler/wiki/Settings)
   - [Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Settings#card-farming)
