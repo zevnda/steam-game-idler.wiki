@@ -4,6 +4,8 @@
 ### Table of contents
 
 - [Download and install](https://github.com/probablyraging/steam-game-idler/wiki/Download-and-install)
+- [Build it yourself](https://github.com/probablyraging/steam-game-idler/wiki/Build-it-yourself)
+
 - [User interface](https://github.com/probablyraging/steam-game-idler/wiki/User-interface)
   - [Login screen](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#login-screen)
   - [Dashboard](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#dashboard)
