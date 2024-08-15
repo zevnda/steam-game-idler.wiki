@@ -27,5 +27,3 @@ The achievement unlocker screen shows you the available games list for the Steam
 
 1. **Game card:**
    - Clicking on the game's banner image will take you to the game's achievement unlocker screen. From here you are able to manually unlock individual achievements, or unlock all achievements at once
-
-# Automated features
