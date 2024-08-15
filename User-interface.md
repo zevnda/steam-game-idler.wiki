@@ -5,6 +5,7 @@ When you first run SGI you will be greeted by a sort of "sign in screen" All you
    - For example `probablyraging`
    - To find your Steam profile navigate to your Steam profile and click on 'Edit Profile'
    - In the 'General' tab you will see an option for `Custom URL`. If you have set a custom URL before, this will be what you use to sign into SGI with
+   - If you have not set a custom URL, follow the steps below to find your ID64
 
 2. **Steam ID64:**
    - For example `76561198158912649`
