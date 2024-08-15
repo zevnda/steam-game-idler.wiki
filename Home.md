@@ -12,6 +12,7 @@
   - [Header](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#header)
   - [Sidebar](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#sidebar)
   - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#main-window)
+  - [Screenshots](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#screenshots)
 
 - [Features](https://github.com/probablyraging/steam-game-idler/wiki/Features)
   - [Main window](https://github.com/probablyraging/steam-game-idler/wiki/Features#main-window)
