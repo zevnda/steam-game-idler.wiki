@@ -16,9 +16,10 @@ Automatic card farming simulates playing games in order to earn trading cards th
 4. **Let SGI do the rest:**
    - SGI will fetch information regarding how many card drops are available for each game in your list. This step may take a minute depending on how many games you have in your list and you internet speed. One done, card farming will begin
    - Once card farming begins, you will see a screen showing you how many games are being idled and how many cards drops remain. You may also stop farming cards at any time by pressing the `Stop` icon
-   - SGI uses a method _([shared by other users on this Steam community thread](https://steamcommunity.com/groups/idlemastery/discussions/0/1485487749771924917/))_ to farm cards in the most efficient way possible. Check here for a more detailed explanation of these steps
-   - Note that
-
+   - SGI uses a method _([shared by other users on this Steam community thread](https://steamcommunity.com/groups/idlemastery/discussions/0/1485487749771924917/))_ to farm cards in the most efficient way possible. Check [here](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features#idling-method-for-card-farming) for a more detailed explanation of these steps
+   - Note that not all games drops cards at the same intervals, and newer accounts may take longer to farm cards _(up to 3 hours for the first drop)_
+   - It is wise to set your Steam status as offline during card farming as your friends will see you starting/stopping playing games frequently
+   - Once a game has no card drops remaining it will be removed from your `Card farming list`. Once all the games in your list have been successfully farmed, you will see a 'finished' screen
 
 ### Idling method for card farming
 ```
