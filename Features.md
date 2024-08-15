@@ -7,6 +7,7 @@ These features are identical across both the Game Idler and Achievement Unlocker
 
 2. **Automate button:**
    - This is a drop down menu that will allow you to start automated features like `Card Farming` and `Achievement Unlocker`
+   - Check the [Automated features](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features) section for more information about these features
    - Make sure to check your `settings` first
 
 3. **Game information button:**
