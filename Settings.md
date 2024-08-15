@@ -23,7 +23,7 @@ This will display logs regarding certain features of SGI, such as setting change
 > Do not share these credentials with anyone
 
 > [!Note]
-> If you do not plan to use the 'Card Farming' feature you can skip these steps
+> If you do not plan to use the 'Card Farming' feature you can skip these steps. These credentials may randomly change from time to time, if they do, repeat the steps below
 ***
 
 1. **Log In to Steam Community Website:**
