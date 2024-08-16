@@ -6,9 +6,7 @@
 ## Steps
 1. **Clone**: `git clone https://github.com/probablyraging/steam-game-idler.git`
 2. **Install deps**: `cd ./steam-game-idler` & `npm install`
-3. **Build idler**: `msbuild ./idler-csharp/idler.csproj`
-	* Outputs to `/libs` dir in `/src-tauri`
-4. **Build achievement unlocker**: `msbuild ./achievement-unlocker-chsarp/AchievementUnlocker.csproj`
-	* Outputs to `/libs` dir in `/src-tauri`
-5. **Build app**: `npm run tauri build`
-    * Outputs to `/src-tauri/target/release/bundle`
+3. **Build libs**: `msbuild ./libs/idler/` & `msbuild ./libs/achievement-unlocker/`
+   - Outputs to `/src-tauri/libs/`
+4. **Build app**: `npm run tauri build`
+    * Outputs to `/src-tauri/target/release/bundle/`
