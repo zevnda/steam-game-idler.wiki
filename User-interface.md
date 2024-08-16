@@ -61,16 +61,16 @@ The main window is where content is updated and displayed when you switch betwee
 ![image](https://github.com/user-attachments/assets/0717a8de-789f-4022-a646-7d7bfd4c4148)
 
 2. **Dashboard**
-![image](https://github.com/user-attachments/assets/d9af1780-3877-4eb6-ba7d-9c23a8e933ac)
+![sgi_1](https://github.com/user-attachments/assets/74682845-589d-4d99-a279-5648fb732cbc)
 
 3. **Settings**
-![image](https://github.com/user-attachments/assets/419af5c8-d01a-45ce-af55-b01595791a90)
+![sgi_2](https://github.com/user-attachments/assets/496f1875-ca81-49fd-a44c-7f0a15ef1d4c)
 
 4. **Card farming**
-![image](https://github.com/user-attachments/assets/2d0d9f6f-ec2e-42e7-94c6-198bf5f75ab4)
+![sgi_3](https://github.com/user-attachments/assets/c28f76db-5802-4e78-a5c0-c8a98b9165e3)
 
 5. **Auto achievement unlocker**
-![image](https://github.com/user-attachments/assets/ec065de8-5284-4887-98f0-4ef10e9581ed)
+![sgi_4](https://github.com/user-attachments/assets/68fb976e-5cbf-4023-bcd6-381431d9bd7f)
 
 6. **Manual achievement unlocker**
-![image](https://github.com/user-attachments/assets/04798a82-4044-4a3d-8dac-488917ecbe49)
+![sgi_5](https://github.com/user-attachments/assets/66cf6b76-a0af-4d6b-a31e-bbf73dbc1eb6)
