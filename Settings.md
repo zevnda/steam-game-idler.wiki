@@ -14,7 +14,7 @@
    - Each time a new achievement is unlocked, SGI will randomly select a time interval between the two values you set. For example, if you set the slider to `between 60 and 180 minutes`, SGI will start a random countdown timer that lasts between 1 and 3 hours. The next achievement will only be unlocked when that timer reaches 0
 
 # Logs
-This will display logs regarding certain features of SGI, such as setting changes, tasks performed during automation, and errors. If you have any issues while using SGI, check these logs as it may display information regarding the issue
+This will display logs regarding certain features of SGI, such as changes to settings, tasks performed during automation, and errors. If you have any issues while using SGI, check these logs as it may display information regarding the issue
 
 # Steam credentials
 
