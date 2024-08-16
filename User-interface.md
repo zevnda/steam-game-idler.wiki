@@ -70,4 +70,4 @@ The main window is where content is updated and displayed when you switch betwee
 ![image](https://github.com/user-attachments/assets/2d0d9f6f-ec2e-42e7-94c6-198bf5f75ab4)
 
 5. **Achievement unlocker**
-![image](https://github.com/user-attachments/assets/6ac0a5f1-d9fe-4fe8-bba4-1a86473f9ec1)
+![image](https://github.com/user-attachments/assets/9b0303d1-92e6-4db4-b6a9-92ecb3a5642d)
