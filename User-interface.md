@@ -64,7 +64,7 @@ The main window is where content is updated and displayed when you switch betwee
 ![image](https://github.com/user-attachments/assets/d9af1780-3877-4eb6-ba7d-9c23a8e933ac)
 
 3. **Settings**
-![image](https://github.com/user-attachments/assets/99fa2a4c-3939-49d2-9358-b1fccc50b77b)
+![image](https://github.com/user-attachments/assets/419af5c8-d01a-45ce-af55-b01595791a90)
 
 4. **Card farming**
 ![image](https://github.com/user-attachments/assets/2d0d9f6f-ec2e-42e7-94c6-198bf5f75ab4)
