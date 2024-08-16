@@ -6,13 +6,12 @@
 
 # Achievement unlocker
 
-1. **Random intervals:**
-   - SGI will unlock a single achievement at random intervals between `30 minutes` and `2 hours`
-   - When the achievement unlocker is running, you will see a countdown timer for when the next achievement will be unlocked
+1. **Idle games while active:**
+   - While the achievement unlocker is running, the current game will be idled for the duration of time it takes to unlock all the available achievements, or until it is manually stopped. By default games are not idled when unlocking achievements
 
 2. **Unlock interval:**
-   - This will determine how often SGI will unlock a new achievement *(in minutes)*
-   - Disbled when `Random intervals` is `enabled`
+   - This will determine how often SGI will unlock a new achievement *(in minutes)*. 
+   - Each time a new achievement is unlocked, SGI will randomly select a time interval between the two values you set. For example, if you set the slider to `between 60 and 180 minutes`, SGI will start a random countdown timer that lasts between 1 and 3 hours. The next achievement will only be unlocked when that timer reaches 0
 
 # Logs
 This will display logs regarding certain features of SGI, such as setting changes, tasks performed during automation, and errors. If you have any issues while using SGI, check these logs as it may display information regarding the issue
