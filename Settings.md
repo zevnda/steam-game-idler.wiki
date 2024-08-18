@@ -1,7 +1,7 @@
 # Card farming
 
 1. **Steam credentials:**
-   - SGI requires your Steam community credentials for the account you plan to farm cards for in order to see if games in your library have card drop remaining or not. While I would generally advise not sharing sensitive information with strangers on the internet, unfortunately this is currently the only way to track and monitor card drops
+   - SGI requires your Steam community credentials for the account you plan to farm cards on in order to see if games in your library have card drops remaining or not. While I would generally advise against sharing sensitive information with strangers on the internet, unfortunately this is currently the only way to track and monitor card drops
      - Read the [Steam credentials](https://github.com/probablyraging/steam-game-idler/wiki/Settings#steam-credentials) section on how to find them
 
 # Achievement unlocker
