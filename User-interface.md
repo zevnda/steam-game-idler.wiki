@@ -1,60 +1,57 @@
 ## Login screen
-When you first run SGI you will be greeted by a sort of "sign in screen" All you need is your publicly available **Steam custom URL name** or **ID64**, this is needed in order to pull your Steam game library from the Steam API
+When you first launch SGI, you'll see the login screen. To proceed, simply enter your publicly available `Steam custom URL name` or your `Steam ID64`. This information is required in order to retrieve your Steam game library through the Steam API.
 
-1. **Steam profile name:**
-   - For example `probablyraging`
-   - To find your Steam profile navigate to your Steam profile and click on 'Edit Profile'
-   - In the 'General' tab you will see an option for `Custom URL`. If you have set a custom URL before, this will be what you use to sign into SGI with
+1. **Steam custom URL name:**
+   - Go to your Steam profile and click on `Edit Profile`
+   - In the `General` tab you will see an option for `Custom URL`. If you have set a custom URL before, this will be what you use to sign in to SGI with
    - If you have not set a custom URL, follow the steps below to find your ID64
 
 2. **Steam ID64:**
-   - For example `76561198158912649`
-   - If you have not set a custom URL before then you will have a SteamID64 instead, which is a string of random numbers. You can find your ID64 by going back to your Steam profile and looking at the `URL` at the top of the page both in your browser and the Steam desktop app
-   - The url should look something like this `https://steamcommunity.com/profiles/76561198158912649` where `76561198158912649` is your ID64. This will be what you use to sign in to SGI with
+   - Go to your Steam profile and looking at the `URL` at the top of the page, both in your browser and the Steam desktop app
+   - The url should look something like this `https://steamcommunity.com/profiles/76561198158912649` where `76561198158912649` is your ID64. This will be what you use to log in to SGI with
 
 ## Dashboard
-Once you have signed in you will be placed on the dashboard. This is the main page of SGI and this is where you will navigate the dashboard 
+Once you have logged in, you will be placed on the dashboard. Within the dashboard you will see all of the following:
 
-Within the dashboard you will see all of the following:
 1. **[Header](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#header)**
 2. **[Sidebar](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#sidebar)**
 3. **[Main window](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#main-window)**
 
 ## Header
+You can drag the window around by grabbing the blank area of the header
+
 1. **Search bar:**
    - Use the search bar to search for a Steam game in your library by game its title
 
 2. **Theme switch:**
-   - Switch between `dark`, `light`, and `system` modes
+   - Switch between `dark`, `light`, and `system` themes
 
 3. **Steam information:**
-   - This area displays the `Profile name`, `ID64`, and `Avatar` of the currently signed in Steam account
+   - This area displays the `Profile name`, `ID64`, and `Avatar` of the currently logged in Steam account
 
 4. **Window controls**
    - Standard `minimiz`, `maximize`, and `close` buttons
 
 ## Sidebar
-1. **Logo:**
-   - This is the SGI logo
 
-2. **Game idler button:**
-   - Click to navigate to the Game Idler tab
+1. **Game idler button:**
+   - Click to navigate to the [Game Idler](https://github.com/probablyraging/steam-game-idler/wiki/Features#game-idler) screen
 
-3. **Achievement unlocker button:**
-   - Click to navigate to the Achievement Unlocker tab
+2. **Achievement unlocker button:**
+   - Click to navigate to the [Achievement Unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Features#achievement-unlocker) screen
 
-4. **Settings button:**
-   - Click to navigate to the Settings menu
+3. **Settings button:**
+   - Click to navigate to the [Settings](https://github.com/probablyraging/steam-game-idler/wiki/Settings) screen
 
-5. **Sign out button:**
-   - Click to sign out from the current Steam profile. This will also delete any locally stored information about the profile such as;
-      - User summary including `Profile name`, `ID64`, and `Avatar`
+4. **Log out button:**
+   - Click to log out from the current Steam profile. This will delete any locally stored information about the profile, such as;
+      - User summary data including `Profile name`, `ID64`, and `Avatar`
       - Steam credentials if you've supplied them
       - Cached games list
       - Your custom settings will not be deleted
 
 ## Main window
-The main window is where content is updated and displayed when you switch between screen in the `Sidebar`. A lot of what is displayed here is covered in the [Features](https://github.com/probablyraging/steam-game-idler/wiki/Features) section of this Wiki
+The main window is where content is updated and displayed when you switch between screen in the [Sidebar](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#sidebar). A lot of what is displayed here is covered in the [Features](https://github.com/probablyraging/steam-game-idler/wiki/Features) section of this Wiki
 
 ## Screenshots
 1. **Login screen**
