@@ -1,20 +1,20 @@
 ## Main window
-These features are identical across both the Game Idler and Achievement Unlocker screen. Check [Game idler](https://github.com/probablyraging/steam-game-idler/wiki/Features#Game-idler) and [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Features#Achievement-unlocker) for their individual features
+These features are identical across both the [Game idler](https://github.com/probablyraging/steam-game-idler/wiki/Features#Game-idler) and [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Features#Achievement-unlocker) screen
 
 1. **Games list:**
-   - Each game has it own 'game card' which consists of a game banner image, the game's name, and a drop down menu
-   - Clicking on the drop down menu presents you with the ability to idle the game, view the game's achievements unlocker screen, as well as add the game to your `favorites`, `card farming` and `achievements lists`
+   - Each game has it own `game card` which consists of a `game banner image`, `game name`, and `drop down menu`
+   - The drop down menu gives you the ability to idle the game, view the game's achievements unlocker screen, as well as add the game to your `favorites`, `card farming` and `achievements lists`
 
 2. **Automate button:**
-   - This is a drop down menu that will allow you to start automated features like `Card Farming` and `Achievement Unlocker`
+   - This menu will allow you to start automated features like [Card Farming](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features#card-farming) and [Achievement Unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features#achievement-unlocker)
    - Check the [Automated features](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features) section for more information about these features
 
 3. **Game information button:**
    - Enabling this will display each games `Playtime` and `Last played` date
 
-4. **Sort drop down**
-   - Allows you to sort your the game's list in a few different ways
-   - Change the sort type to `Favorites`, `Card Farming`, or `Achievements Unlocker` to view/modify the games in those respective lists
+4. **Sort menu**
+   - Allows you to sort the game's list in a few different ways
+   - Change the sort type to `Favorites`, `Card Farming`, or `Achievement Unlocker` to view/modify the games in those respective lists
 
 ## Game idler
 The game idler screen shows you the available games list for the Steam account you are currently signed in as. From here you are able to manually idle one or more games _(approx. 30 games consecutively)_, or start the automated `Card Farming` feature
