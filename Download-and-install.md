@@ -1,5 +1,5 @@
 ## Steps
-1. **Download the [latest release]():**
+1. **Download the [latest release](https://github.com/probablyraging/steam-game-idler/releases):**
    - For example `Steam.Game.Idler_1.2.2_x64_en-US.msi`
 
 2. **Install the package:**
