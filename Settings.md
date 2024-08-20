@@ -1,6 +1,12 @@
 # Card farming
 
-1. **Steam credentials:**
+1. **Card farming list:**
+   - When active, only games you manually add to the `card farming list` will be farmed
+
+2. **All games with drops:**
+   - All games in your library with 1 or more card drops remaining will be farmed
+
+3. **Steam credentials:**
    - SGI requires your Steam community credentials for the account you plan to farm cards on in order to see if games in your library have card drops remaining or not. While I would generally advise against sharing sensitive information with strangers on the internet, unfortunately this is currently the only way to track and monitor card drops
      - Read the [Steam credentials](https://github.com/probablyraging/steam-game-idler/wiki/Settings#steam-credentials) section on how to find them
 
