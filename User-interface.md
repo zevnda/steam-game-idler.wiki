@@ -46,7 +46,7 @@ The main window is where content is updated and displayed when you switch betwee
 
 ## Screenshots
 1. **Login screen**
-![image](https://github.com/user-attachments/assets/0717a8de-789f-4022-a646-7d7bfd4c4148)
+![image](https://github.com/user-attachments/assets/4d5f537c-9b7d-48f6-985b-b36ee1d75850)
 
 2. **Dashboard**
 ![sgi_1](https://github.com/user-attachments/assets/74682845-589d-4d99-a279-5648fb732cbc)
