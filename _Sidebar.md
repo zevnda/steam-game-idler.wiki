@@ -4,7 +4,7 @@
 - [Build it yourself](https://github.com/probablyraging/steam-game-idler/wiki/Build-it-yourself)
 
 - [User interface](https://github.com/probablyraging/steam-game-idler/wiki/User-interface)
-  - [Login screen](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#login-screen)
+  - [Welcomescreen](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#welcome-screen)
   - [Dashboard](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#dashboard)
   - [Header](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#header)
   - [Sidebar](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#sidebar)
