@@ -1,14 +1,5 @@
-## Login screen
-When you first launch SGI, you'll see the login screen. To proceed, simply enter your publicly available `Steam custom URL name` or your `Steam ID64`. This information is required in order to retrieve your Steam game library through the Steam API.
-
-1. **Steam custom URL name:**
-   - Go to your Steam profile and click on `Edit Profile`
-   - In the `General` tab you will see an option for `Custom URL`. If you have set a custom URL before, this will be what you use to sign in to SGI with
-   - If you have not set a custom URL, follow the steps below to find your ID64
-
-2. **Steam ID64:**
-   - Go to your Steam profile and looking at the `URL` at the top of the page, both in your browser and the Steam desktop app
-   - The url should look something like this `https://steamcommunity.com/profiles/76561198158912649` where `76561198158912649` is your ID64. This will be what you use to log in to SGI with
+## Welcome screen
+When you first launch SGI you will be greeted by the welcome screen. To proceed, make sure the Steam desktop app is running and you are signed in to your account, and click `Continue` to proceed to the [Dashboard](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#dashboard).
 
 ## Dashboard
 Once you have logged in, you will be placed on the dashboard. Within the dashboard you will see all of the following:
