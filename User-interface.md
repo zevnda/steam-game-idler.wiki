@@ -49,10 +49,10 @@ The main window is where content is updated and displayed when you switch betwee
 ![image](https://github.com/user-attachments/assets/4d5f537c-9b7d-48f6-985b-b36ee1d75850)
 
 2. **Dashboard**
-![sgi_1](https://github.com/user-attachments/assets/74682845-589d-4d99-a279-5648fb732cbc)
+![image](https://github.com/user-attachments/assets/ba535a20-8fd7-41fe-8dea-91601588b92a)
 
 3. **Settings**
-![sgi_2](https://github.com/user-attachments/assets/496f1875-ca81-49fd-a44c-7f0a15ef1d4c)
+![image](https://github.com/user-attachments/assets/6484ac8b-4566-4f65-bfd9-570dfbc125cb)
 
 4. **Card farming**
 ![sgi_3](https://github.com/user-attachments/assets/c28f76db-5802-4e78-a5c0-c8a98b9165e3)
