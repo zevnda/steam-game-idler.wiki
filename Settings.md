@@ -1,3 +1,5 @@
+Use the `Reset settings` button to reset all settings to default
+
 # Card farming
 
 1. **Card farming list:**
@@ -15,7 +17,10 @@
 1. **Idle games while active:**
    - While the achievement unlocker is running, the current game will be idled for the duration of time it takes to unlock all the available achievements, or until it is manually stopped. By default games are not idled when unlocking achievements
 
-2. **Unlock interval:**
+2. **Skip hidden achievements:**
+   - Achievements that are listed as `hidden` by the game developer will be skipped
+
+3. **Unlock interval:**
    - This will determine how often SGI will unlock a new achievement *(in minutes)*. 
    - Each time a new achievement is unlocked, SGI will randomly select a time interval between the two values you set. For example, if you set the slider to `between 60 and 180 minutes`, SGI will start a random countdown timer that lasts between 1 and 3 hours. When the timer reaches `0`, an achievement will be unlocked and a new random countdown timer will begin
 
