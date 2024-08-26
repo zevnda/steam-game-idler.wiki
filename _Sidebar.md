@@ -1,5 +1,6 @@
 ### Table of contents
 
+- [Home](https://github.com/probablyraging/steam-game-idler/wiki)
 - [Download and install](https://github.com/probablyraging/steam-game-idler/wiki/Download-and-install)
 - [Build it yourself](https://github.com/probablyraging/steam-game-idler/wiki/Build-it-yourself)
 
