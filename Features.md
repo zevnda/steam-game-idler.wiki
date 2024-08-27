@@ -5,14 +5,19 @@ These features are identical across both the [Game idler](https://github.com/pro
    - Each game has it own `game card` which consists of a `game banner image`, `game name`, and `drop down menu`
    - The drop down menu gives you the ability to idle the game, view the game's achievements unlocker screen, as well as add the game to your `favorites`, `card farming` and `achievements lists`
 
-2. **Automate button:**
+2. **Manually add a game button:**
+   - Allows users to add games that they do not own, but have in their Steam library, such as family shared games
+   - Manually added games will appear in the `favorites` list
+   - Adding games that you do not have access to will not allow you to idle or unlock achievement for them
+
+3. **Automate button:**
    - This menu will allow you to start automated features like [Card Farming](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features#card-farming) and [Achievement Unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features#achievement-unlocker)
    - Check the [Automated features](https://github.com/probablyraging/steam-game-idler/wiki/Automated-features) section for more information about these features
 
-3. **Game information button:**
+4. **Game information button:**
    - Enabling this will display each games `Playtime` and `Last played` date
 
-4. **Sort menu**
+5. **Sort menu**
    - Allows you to sort the game's list in a few different ways
    - Change the sort type to `Favorites`, `Card Farming`, or `Achievement Unlocker` to view/modify the games in those respective lists
 
