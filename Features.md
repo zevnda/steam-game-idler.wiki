@@ -15,6 +15,21 @@ The `achievement manager` allows you manually unlock and unlock individual game 
 6. Use the `search bar` at the top of the `achievement manager` screen to search for an achievement by its title
 
 ## Card farming
+Automatic card farming simulates playing games in order to earn trading cards that can be used to craft badges, earn reward, and can be sold on the Steam marketplace for real currency. Read the [Steam Trading Card FAQ](https://steamcommunity.com/tradingcards/faq) for more information
 
+1. Navigate to the `dashboard` and click on the `games list` button in the `sidebar`
+2. Hover over the `game banner image` of the game you wish to farm cards for, click on the `drop down menu` _(3 vertical dots icon)_ button
+3. Click on the `add to card farming` option
+   - You can add multiple games
+4. Click on the `automate` button, and click `start card farming`
+   - It is recommended to change the settings before you begin
 
 ## Achievement unlocker
+Automatic achievement unlocker will attempt to unlock your games achievement in the most legit looking way possible
+
+1. Navigate to the `dashboard` and click on the `games list` button in the `sidebar`
+2. Hover over the `game banner image` of the game you wish to unlock achievements for, click on the `drop down menu` _(3 vertical dots icon)_ button
+3. Click on the `add to achievement unlocker` option
+   - You can add multiple games
+4. Click on the `automate` button, and click `start achievement unlocker`
+   - It is recommended to change the settings before you begin
