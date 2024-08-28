@@ -25,16 +25,13 @@ You can drag the window around by grabbing the blank area of the header
 
 ## Sidebar
 
-1. **Game idler button:**
-   - Click to navigate to the [Game Idler](https://github.com/probablyraging/steam-game-idler/wiki/Features#game-idler) screen
+1. **Games list button:**
+   - Click to navigate to the [Games list](https://github.com/probablyraging/steam-game-idler/wiki/Features#game-idler) screen
 
-2. **Achievement unlocker button:**
-   - Click to navigate to the [Achievement Unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Features#achievement-unlocker) screen
-
-3. **Settings button:**
+2. **Settings button:**
    - Click to navigate to the [Settings](https://github.com/probablyraging/steam-game-idler/wiki/Settings) screen
 
-4. **Log out button:**
+3. **Log out button:**
    - Click to log out from the current Steam profile. This will delete any locally stored information about the profile, such as;
       - User summary data including `Profile name`, `ID64`, and `Avatar`
       - Steam credentials if you've supplied them
