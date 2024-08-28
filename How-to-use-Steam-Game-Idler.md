@@ -1,0 +1,31 @@
+> [!Note]
+> The Steam desktop app must be running and you must be signed into your account
+
+1. **Welcome screen:**
+   - When you first launch SGI you will be greeted by the `welcome screen`. To proceed, make sure the Steam desktop app is running and you are signed in to your account, then click `Continue` to proceed to the `dashboard`
+
+2. **Dashboard:**
+   - Once on the `dashboard` you will see all of the following:
+     - Header
+     - Sidebar
+     - Games list
+
+3. **Header:**
+   - The SGI logo
+   - Use the `search bar` to search for a Steam game in your library by game its title
+   - Switch between `dark`, `light`, and `system` themes
+   - `Profile name`, `ID64`, and `Avatar` of the currently logged in Steam account
+   - Standard `minimize`, `maximize`, and `close` buttons
+
+4. **Sidebar:**
+   - Game list button
+     - Navigate to the `games list` screen
+   - Settings button
+     - Navigate to the `settings` screen
+   - Logout button
+     - Logout of the currently logged in Steam account and remove locally stored data such as; `Profile name`, `ID64`, and `Avatar`, Steam credentials if you've supplied them, and your cached games list
+
+5. **Games list:**
+   - The games list shows you the available games for the Steam account you are currently signed in as
+   - From here you are able to manually idle one or more games, view the achievement manager where you can manually unlock and lock achievements, or started automated features such as `card farming` and `achievement unlocker`
+   - A more detailed breakdown of these features can be found in the features section
