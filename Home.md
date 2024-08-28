@@ -7,4 +7,6 @@
 
 - [Download and install](https://github.com/probablyraging/steam-game-idler/wiki/Download-and-install)
 - [Build it yourself](https://github.com/probablyraging/steam-game-idler/wiki/Build-it-yourself)
-
+- [User interface](https://github.com/probablyraging/steam-game-idler/wiki/User-interface)
+- [Features](https://github.com/probablyraging/steam-game-idler/wiki/Features)
+- [Settings](https://github.com/probablyraging/steam-game-idler/wiki/Settings)
