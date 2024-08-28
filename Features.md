@@ -1,8 +1,7 @@
-## Main window
-These features are identical across both the [Game idler](https://github.com/probablyraging/steam-game-idler/wiki/Features#Game-idler) and [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Features#Achievement-unlocker) screen
+## Page header
 
 1. **Games list:**
-   - Each game has it own `game card` which consists of a `game banner image`, `game name`, and `drop down menu`
+   - Each game has it own Game card
    - The drop down menu gives you the ability to idle the game, view the game's achievements unlocker screen, as well as add the game to your `favorites`, `card farming` and `achievements lists`
 
 2. **Manually add a game button:**
@@ -21,14 +20,10 @@ These features are identical across both the [Game idler](https://github.com/pro
    - Allows you to sort the game's list in a few different ways
    - Change the sort type to `Favorites`, `Card Farming`, or `Achievement Unlocker` to view/modify the games in those respective lists
 
-## Game idler
-The game idler screen shows you the available games list for the Steam account you are currently signed in as. From here you are able to manually idle one or more games _(approx. 30 games consecutively)_, or start the automated `Card Farming` feature
+## Game Cards
+The games list screen shows you the available games for the Steam account you are currently signed in as. From here you are able to manually idle one or more games _(approx. 30 games consecutively)_, or view the achievement manager where you can manually unlock and lock achievements
 
-1. **Game card:**
-   - Clicking on the game's banner image will allow you to start manually idling that game. A small external window will appear showing the game's banner image. When you see this window, it means SGI is currently idling that game and will continue to idle it until you manually close the window
-
-## Achievement unlocker
-The achievement unlocker screen shows you the available games list for the Steam account you are currently signed in as. Clicking on a game's banner image will take you to that game's achievement unlocker screen where you are able to manually unlock achievements for that game, or you can start the automated `Achievement Unlocker` feature
-
-1. **Game card:**
-   - Clicking on the game's banner image will take you to the game's achievement unlocker screen. From here you are able to manually unlock individual achievements, or unlock all achievements at once
+1. **Game banner image:**
+   - Hovering over the game's banner image will show 3 buttons, the `start idling` _(play icon)_, `achievement manager` _(award icon)_, and `game card menu` _(3 vertical dots)_ buttons
+   - When clicking the `start idling`, a small external window will appear showing the game's banner image. When you see this window, it means SGI is currently idling that game and will continue to idle it until you manually close the window
+   - When clicking the `achievement manager`, you will be able to view all available achievements for that game. This is where you can unlock and lock achievements manually
