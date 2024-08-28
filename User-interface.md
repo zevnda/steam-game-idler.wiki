@@ -31,5 +31,6 @@ The `sidebar` contains the following;
 
 ## Games list
    - The games list shows you the available games for the Steam account you are currently signed in as
+   - Each game is represented in the list by a `game card` with a `game image banner`. Hovering over the `game image banner` will display the `start idling`, `achievement manager`, and `drop down menu` button
    - From here you are able to manually idle one or more games, view the achievement manager where you can manually unlock and lock achievements, or start automated features such as `card farming` and `achievement unlocker`
-   - A more detailed breakdown of these features can be found in the features section
+   - A more detailed breakdown of these features can be found in the [features](https://github.com/probablyraging/steam-game-idler/wiki/Features) section
