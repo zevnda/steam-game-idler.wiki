@@ -1,6 +1,3 @@
-> [!Note]
-> The Steam desktop app must be running and you must be signed into your account
-
 ## Welcome screen
 When you first launch SGI you will be greeted by the `welcome screen`. To proceed, make sure the Steam desktop app is running and you are signed in to your account, then click `Continue` to proceed to the `dashboard`
 
