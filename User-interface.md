@@ -8,7 +8,7 @@ Once on the `dashboard` you will see all of the following:
    - Games list
 
 ## Header
-The `header` contains the following;
+The `header` contains the following:
 
    - **Search bar:**
      - Use the `search bar` to search for a Steam game in your library by its title
@@ -30,7 +30,17 @@ The `sidebar` contains the following;
      - Logout of the currently logged in Steam account and remove locally stored data such as; `Profile name`, `ID64`, and `Avatar`, Steam credentials if you've supplied them, and your cached games list
 
 ## Games list
-   - The games list shows you the available games for the Steam account you are currently signed in as
-   - Each game is represented in the list by a `game card` with a `game image banner`. Hovering over the `game image banner` will display the `start idling`, `achievement manager`, and `drop down menu` button
-   - From here you are able to manually idle one or more games, view the achievement manager where you can manually unlock and lock achievements, or start automated features such as `card farming` and `achievement unlocker`
-   - A more detailed breakdown of these features can be found in the [features](https://github.com/probablyraging/steam-game-idler/wiki/Features) section
+The `games list` contains the following;
+
+- **Page header:**
+   - **Title:** The title of the current page
+   - **Add a game button:** Add games that you do not own, but have in your Steam library, such as family shared games
+   - **Automated button:** Start automated features such as `card farming` and `achievement unlocker`
+   - **Sort menu:** Sort the games list by a variety of filters
+
+- **Game cards:**
+   - **Game banner image:** Hover the game banner image to display the following
+   - **Start idling button:** Start manually idling the hovered game
+   - **Achievement manager button**: View the game's achievement manager screen
+   - **Drop down menu:** Displays more options, such as, adding/removing the game to/from your `favorites`, `card farming`, and `achievement unlocker` lists
+   - Check the [features](https://github.com/probablyraging/steam-game-idler/wiki/Features) section for a detailed breakdown of these features
