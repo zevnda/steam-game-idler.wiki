@@ -15,7 +15,7 @@ The `header` contains the following:
    - **Theme switch:**
      - Switch between `dark`, `light`, and `system` themes
    - **User summary:**
-     - `Profile name`, `ID64`, and `Avatar` of the currently logged in Steam account
+     - The `Profile name`, `ID64`, and `Avatar` of the currently logged in Steam account
    - **Window controls:**
      - Standard `minimize`, `maximize`, and `close` buttons
 
@@ -27,7 +27,7 @@ The `sidebar` contains the following;
    - **Settings button:**
      - Navigate to the `settings` screen
    - **Logout button:**
-     - Logout of the currently logged in Steam account and remove locally stored data such as; `Profile name`, `ID64`, and `Avatar`, Steam credentials if you've supplied them, and your cached games list
+     - Logout of the currently logged in Steam account and remove locally stored data such as; user summary, Steam credentials if you've supplied them, and your cached games list
 
 ## Games list
 The `games list` contains the following;
