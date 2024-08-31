@@ -5,7 +5,7 @@ The `manual game idler` allows you to manually select 1 or more games to idle. W
 2. Hover over the `game banner image` of the game you wish to idle, and click on the `start idling` _(play icon)_ button
 
 ## Achievement manager
-The `achievement manager` allows you manually unlock and unlock individual game achievements, as well as unlock and lock all achievements at once
+The `achievement manager` allows you manually unlock and lock individual game achievements, as well as unlock and lock all achievements at once
 
 1. Navigate to the `dashboard` and click on the `games list` button in the `sidebar`
 2. Hover over the `game banner image` of the game you wish to view the achievements for, and click on the `achievement manager` _(award icon)_ button. This will take you to the `achievement manager` screen
