@@ -4,7 +4,7 @@
    - Opt out of receiving automatic updates for SGI _(not recommended)_
 
 2. **Delete locally saved data on logout:**
-   - Delete local data such as `steam credentials`, `favorites`, `card farming`, and `achievement unlocker` lists, when logging out of SGI
+   - Delete local data such as `steam credentials`, `favorites`, `card farming`, and `achievement unlocker` lists, when logging out of SGI using the `logout` button
 
 ## Card farming
 
