@@ -1,9 +1,14 @@
 ## General
 
-1. **Disable automatic updates:**
+1. **Stealth idle windows:**
+   - Allows users to idle games with no external idle window appearing on the desktop/taskbar
+   - When active, if manually idling one or more games, you will have to manually end the idler process `(SteamUtility.exe)` for each game from Windows task manager. This task is done automatically during `card farming` and `achievement unlocker` tasks
+   - If you manually idle multiple games at once, you likely won't know which process is for which game, as the process itself isn't uniquely named like the idler window is
+
+2. **Disable automatic updates:**
    - Opt out of receiving automatic updates for SGI _(not recommended)_
 
-2. **Delete locally stored data on logout:**
+3. **Delete locally stored data on logout:**
    - Delete local data such as `steam credentials`, `favorites`, `card farming`, and `achievement unlocker` lists, when logging out of SGI using the `logout` button
 
 ## Card farming
