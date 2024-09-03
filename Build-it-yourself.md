@@ -16,4 +16,4 @@
      - Outputs to `/src-tauri/target/release/bundle/`
 5. **Create env files:**
    - Create a `.env.dev` and `.env.prod` file in the root of the project
-   - Add a `KEY` variable containing your [Steam Web API Key](https://steamcommunity.com/dev/apikey)
+   - Add a `KEY` variable containing your [Steam Web API Key](https://steamcommunity.com/dev/apikey) to both files
