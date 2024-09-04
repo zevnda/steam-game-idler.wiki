@@ -23,6 +23,20 @@ Automatic card farming simulates playing games in order to earn trading cards th
    - You can add multiple games
 4. Click on the `automate` button, and click `start card farming`
    - It is recommended to change the settings before you begin
+5. You may notice `idle window` processes starting and stopping while `card farming` is active. This is because SGI uses a the followingtactic in order to farm cards as fast as possible
+```
+Start idling each game for 5 minutes
+Stop idling all games for 1 minute
+Start idling each game for 15 seconds (this is where the first set of cards should drop)
+Stop idling all games for 1 minute
+Start idling each game for 30 minutes
+Stop idling all games for 1 minute
+Start idling each game for 15 seconds (this is where the next set of cards should drop)
+Stop idling all games
+-- REPEAT --
+```
+<sub>_There is a three hour wait before the first card drop for newer accounts, and accounts that have refunded a game recently_ <br>
+_Some games drop a card every half hour, but some only drop after 60, 90 or 120 minutes_</sub>
 
 ## Achievement unlocker
 Automatic achievement unlocker will attempt to unlock your games achievement in the most human-like way possible
