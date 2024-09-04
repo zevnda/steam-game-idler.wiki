@@ -11,9 +11,9 @@
 3. **Build libs:**
    - `msbuild ./libs/steam-utility/SteamUtility.csproj`
      - Outputs to `/src-tauri/libs/`
-4. **Build app:**
-   - `npm run tauri build`
-     - Outputs to `/src-tauri/target/release/bundle/`
-5. **Create env files:**
+4. **Create env files:**
    - Create a `.env.dev` and `.env.prod` file in the root of the project
    - Add a `KEY` variable containing your [Steam Web API Key](https://steamcommunity.com/dev/apikey) to both files
+5. **Build app:**
+   - `npm run tauri build`
+     - Outputs to `/src-tauri/target/release/bundle/`
