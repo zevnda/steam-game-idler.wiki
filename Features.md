@@ -23,7 +23,7 @@ Automatic card farming simulates playing games in order to earn trading cards th
    - You can add multiple games
 4. Click on the `automate` button, and click `start card farming`
    - It is recommended to change the settings before you begin
-5. You may notice `idle window` processes starting and stopping while `card farming` is active. This is because SGI uses a the followingtactic in order to farm cards as fast as possible
+5. You may notice `idle window` processes starting and stopping while `card farming` is active. This is because SGI uses the following tactic in order to farm cards as fast as possible
 ```
 Start idling each game for 5 minutes
 Stop idling all games for 1 minute
