@@ -3,7 +3,7 @@
 1. **Stealth idle windows:**
    - Allows users to idle games with no external idle window appearing on the desktop/taskbar
    - When active, if manually idling one or more games, you will have to manually end the idler process `(SteamUtility.exe)` for each game from Window's task manager. This task is done automatically during `card farming` and `achievement unlocker` tasks
-   - If you manually idle multiple games at once, you can tell which process belongs to which game by clicking the drop down next to the process in Window's task manager _([reference image](https://i.imgur.com/YHf5PSv.png))_
+   - If you manually idle multiple games at once, you can tell which process belongs to which game by clicking the drop down next to the process in Window's task manager <sub>_[[reference](https://i.imgur.com/YHf5PSv.png)]_</sub>
 
 2. **Disable automatic updates:**
    - Opt out of receiving automatic updates for SGI _(not recommended)_
