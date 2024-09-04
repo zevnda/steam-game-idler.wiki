@@ -1,5 +1,5 @@
 ## Steps
-1. **Download the `.msi` file from the [latest release](https://github.com/probablyraging/steam-game-idler/releases):**
+1. **Download the `.msi` installer from the [latest release](https://github.com/probablyraging/steam-game-idler/releases) page:**
    - It should look something like this `Steam.Game.Idler_1.2.2_x64_en-US.msi`
 
 2. **Install the package:**
