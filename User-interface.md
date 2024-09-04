@@ -1,11 +1,11 @@
 ## Welcome screen
-When you first launch SGI you will be greeted by the `welcome screen`. To proceed, make sure the Steam desktop app is running and you are signed in to your account, then click `Continue` to proceed to the `dashboard`
+When you first launch SGI you will be greeted by the `welcome screen`. To proceed, make sure the Steam desktop app is running and you are signed in to your account, then click `Continue` to proceed to the [`dashboard`](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#dashboard)
 
 ## Dashboard
 Once on the `dashboard` you will see all of the following:
-- Header
-- Sidebar
-- Games list
+- [Header](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#header)
+- [Sidebar](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#sidebar)
+- [Games list](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#games-list)
 
 ## Header
 The `header` contains the following:
@@ -27,14 +27,14 @@ The `sidebar` contains the following;
 - **Settings button:**
   - Navigate to the `settings` screen
 - **Logout button:**
-  - Logout of the currently logged in Steam account and remove locally stored data such as; user summary, Steam credentials if you've supplied them, and your cached games list
+  - Logout of the currently logged in Steam account
 
 ## Games list
 The `games list` contains the following;
 
 - **Page header:**
-   - **Title:** 
-     - The title of the current page
+   - **Page information:** 
+     - The title and other information for the current page
    - **Add a game button:**
      - Add games that you do not own, but have in your Steam library, such as family shared games
    - **Automated button:**
