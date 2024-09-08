@@ -5,13 +5,20 @@
    - When active, if manually idling one or more games, you will have to manually end the idler process `(SteamUtility.exe)` for each game from Window's task manager. This task is done automatically during `card farming` and `achievement unlocker` tasks
    - If you manually idle multiple games at once, you can tell which process belongs to which game by clicking the drop down next to the process in Window's task manager <sub>_[[image](https://i.imgur.com/YHf5PSv.png)]_</sub>
 
-2. **Get notified about free games:**
+2. **Anti-away status:**
+   - Prevents your Steam status from automatically switching to `away` while SGI is running
+
+3. **Get notified about free games:**
    - When active, SGI will check if there are any Steam games with a discount of `100%` _(making them free)_
    - This will not notify you about free to play game releases, but rather paid games that are on sale for free
    - SGI will check for free games when it launches, and will only check once every 6 hours. If one or more free games are found, you will see a notification in the bottom-right corner
 
-3. **Delete locally stored data on logout:**
+4. **Delete locally stored data on logout:**
    - Delete local data such as `steam credentials`, `favorites`, `card farming`, and `achievement unlocker` lists, when logging out of SGI using the `logout` button
+
+5. **Minimize to tray:**
+   - Allows users to hide SGI while it continues to work in the background by minimizing it to the system tray
+   - Exit SGI completely by right-clicking the icon in the system tray and clicking exit
 
 ## Card farming
 
