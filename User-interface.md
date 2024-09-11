@@ -24,7 +24,7 @@ The `sidebar` contains the following;
 
 - **Game list button:**
   - Navigate to the `games list` screen
-- **Free Games button:**
+- **Free games button:**
    - Visible only when there are free game specials on Steam
 - **Settings button:**
   - Navigate to the `settings` screen
