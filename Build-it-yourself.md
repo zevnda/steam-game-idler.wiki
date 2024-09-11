@@ -1,5 +1,5 @@
 ## Prerequisites
-- Node.js and npm
+- Node.js >= 18
 - Rust and Cargo
 - Visual Studio Build Tools and .NET SDK
 
