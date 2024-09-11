@@ -8,15 +8,10 @@
 2. **Anti-away status:**
    - Prevents your Steam status from automatically switching to `away` while SGI is running
 
-3. **Get notified about free games:**
-   - When active, SGI will check if there are any Steam games with a discount of `100%` _(making them free)_
-   - This will not notify you about free to play game releases, but rather paid games that are on sale for free
-   - SGI will check for free games when it launches, and again every hour while SGI is running. If one or more free games are found, you will see a notification in the bottom-right corner. Clicking the notification will take you to the [Steam specials page](https://store.steampowered.com/search/?maxprice=free&supportedlang=english&specials=1&ndl=1), showing you a list of games that are currently free
-
-4. **Delete locally stored data on logout:**
+3. **Delete locally stored data on logout:**
    - Delete local data such as `steam credentials`, `favorites`, `card farming`, and `achievement unlocker` lists, when logging out of SGI using the `logout` button
 
-5. **Minimize to tray:**
+4. **Minimize to tray:**
    - Allows users to hide SGI while it continues to work in the background by minimizing it to the system tray
    - Exit SGI completely by right-clicking the icon in the system tray and clicking exit
 
