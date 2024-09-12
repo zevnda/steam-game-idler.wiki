@@ -69,5 +69,5 @@ This will display logs regarding certain features of SGI, such as changes to set
    - Paste your credentials in to the appropriate fields and click `Save`
 
 5. **Verify Success:**
-   - Once you click `Save` you should see a `Logged in as [Steam username]` message appear. 
-     *If you do not get a success message, confirm your credentials and retry the steps*
+   - Once you click `Save` you should see a `Logged in as [Steam username]` message appear
+   - If you do not get a success message, confirm your credentials and retry the steps
