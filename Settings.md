@@ -65,7 +65,7 @@ This will display logs regarding certain features of SGI, such as changes to set
    - Locate the `values` for both `sessionid` and `steamLoginSecure`
 
 3. **Add Credentials to Steam Game Idler:** <sub>_[[image](https://i.imgur.com/QB3oJIn.png)]_</sub>
-   - Open Steam Game Idler and click on the `Settings` icon
+   - Open Steam Game Idler and go to `settings > card farming`
    - Paste your credentials in to the appropriate fields and click `Save`
 
 5. **Verify Success:**
