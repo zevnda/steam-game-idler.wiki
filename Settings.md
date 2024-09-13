@@ -11,7 +11,10 @@
 3. **Delete locally stored data on logout:**
    - Delete local data such as `steam credentials`, `favorites`, `card farming`, and `achievement unlocker` lists, when logging out of SGI using the `logout` button
 
-4. **Minimize to tray:**
+4. **Run at startup:**
+   - SGI will be added to your startup programs and will run when Windows starts
+
+5. **Minimize to tray:**
    - Allows users to hide SGI while it continues to work in the background by minimizing it to the system tray
    - Exit SGI completely by right-clicking the icon in the system tray and clicking exit
 
