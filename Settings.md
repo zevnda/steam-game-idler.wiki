@@ -18,6 +18,15 @@
    - Allows users to hide SGI while it continues to work in the background by minimizing it to the system tray
    - Exit SGI completely by right-clicking the icon in the system tray and clicking exit
 
+6. **Steam web API key:**
+   - Allows users to supply their own Steam web API key for fetching user summary and game data
+   - Useful if users want to keep their Steam profile and game details set to private, but still use SGI as normal
+     - This works only when using an API key that is attached to the account you are logged in to SGI as
+     - Some feature still wont work if your profile or game details are private, such as;
+       - Displaying recent games
+       - Displaying lock/unlock state of achievements
+   - API keys are free for all users with a Steam account, you can [get your API key here](https://steamcommunity.com/dev/apikey)
+
 ## Card farming
 
 1. **Card farming list:**
