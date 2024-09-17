@@ -23,7 +23,7 @@
    - Useful if users want to keep their Steam profile and game details set to private, but still use SGI as normal
      - This works only when using an API key that is attached to the account you are logged in to SGI as
      - Some feature still wont work if your profile or game details are private, such as;
-       - Displaying recent games
+       - Displaying recently played games
        - Displaying lock/unlock state of achievements
    - API keys are free for all users with a Steam account, you can [get your API key here](https://steamcommunity.com/dev/apikey)
 
