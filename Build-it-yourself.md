@@ -1,7 +1,7 @@
 ## Prerequisites
-- Node.js >= 18
+- Node.js >= 18.0
 - Rust and Cargo
-- Visual Studio Build Tools and .NET SDK
+- Visual Studio Build Tools and .NET SDK with MSBuild >= 14.0
 
 ## Steps
 1. **Clone:** 
