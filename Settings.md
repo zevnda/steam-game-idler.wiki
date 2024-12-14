@@ -8,17 +8,20 @@
 2. **Anti-away status:**
    - Prevents your Steam status from automatically switching to `away` while SGI is running
 
-3. **Delete locally stored data on logout:**
+3. **Free game notifications:**
+   - Receive native Windows notifications when free Steam games are available to add to your account
+
+4. **Delete locally stored data on logout:**
    - Delete local data such as `steam credentials`, `favorites`, `card farming`, and `achievement unlocker` lists, when logging out of SGI using the `logout` button
 
-4. **Run at startup:**
+5. **Run at startup:**
    - SGI will be added to your startup programs and will run when Windows starts
 
-5. **Minimize to tray:**
+6. **Minimize to tray:**
    - Allows users to hide SGI while it continues to work in the background by minimizing it to the system tray
    - Exit SGI completely by right-clicking the icon in the system tray and clicking exit
 
-6. **Steam web API key:**
+7. **Steam web API key:**
    - Allows users to supply their own Steam web API key for fetching user summary and game data
    - Useful if users want to keep their Steam profile and game details set to private, but still use SGI as normal
      - This works only when using an API key that is attached to the account you are logged in to SGI as
