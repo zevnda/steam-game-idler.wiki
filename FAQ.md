@@ -1,9 +1,9 @@
 ### General
 
 <details>
-<summary><b>Is SGI safe to use?</b></summary>
+<summary><b>Can I get banned for using SGI?</b></summary>
 
-> As of right now, yes. But Valve may change their opinion on card farmers and achievement unlockers at any time. If SGI was to ever become unsafe to use I would update the repo's README to notify users.
+> No, SGI uses Steam's official API and interacts with Steam just like normal gaming activity.
 </details>
 
 <details>
@@ -66,7 +66,7 @@
 > 1. Go to our Steam profile
 > 2. Click on 'Badges'
 > 3. Scroll down, or press `CTRL + F` to search for the game's title
-> 4. In the top-right of the game card you will see either `X card drops remaining` or `no card drops remaining`
+> 4. In the top-right of the game card, you will see either `X card drops remaining` or `no card drops remaining`
 </details>
 
 ### Achievement Unlocker
@@ -74,5 +74,5 @@
 <details>
 <summary><b>Why can't I unlock achievements for a specific game?</b></summary>
 
-> While SGI can unlock most achievements for most games, not all achievements can be unlocked by SGI. Some achievements are tied to in-game statistics, and simply unlocking the achievement through SGI might not work. In most cases, you can manually edit the achievement's statistics in the `statistics` tab.
+> While most achievements for most games can be unlocked with SGI, some can't be. Some achievements are tied to in-game statistics, and simply unlocking the achievement through SGI might not work. In some cases, you can manually edit the achievement's statistics in the `statistics` tab, and in other cases you have to physically complete an in-game activity for the achievement to be unlocked.
 </details>
