@@ -3,7 +3,7 @@
 <details>
 <summary><b>Is SGI safe to use?</b></summary>
 
-> As of right now, yes. But Valve may change their opinion on card farmers and achievement unlockers at any time.
+> As of right now, yes. But Valve may change their opinion on card farmers and achievement unlockers at any time. If SGI was to ever become unsafe to use I would update the repo's README to notify users.
 </details>
 
 <details>
