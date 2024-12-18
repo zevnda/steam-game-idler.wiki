@@ -47,3 +47,10 @@ Automatic achievement unlocker will attempt to unlock your games achievement in 
    - You can add multiple games
 4. Click on the `automate` button, and click `start achievement unlocker`
    - It is recommended to change the settings before you begin
+
+## Auto idle
+Games added to the `auto idle` list will be automatically idled when SGI launches
+
+1. Navigate to the `dashboard` and click on the `games list` button in the `sidebar`
+2. Hover over the `game banner image` of the game you wish to auto idle, click on the `drop down menu` _(3 vertical dots icon)_ button
+3. The next time SGI launches, these games will be automatically idled
