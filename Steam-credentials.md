@@ -14,7 +14,7 @@
 
 ***
 
-1. **Log In to Steam Community Website:**
+1. **Log In to the Steam Community Website:**
    - Open your web browser and log in to the official [Steam Community](https://steamcommunity.com/) website with the account you plan to farm trading cards on
 
 2. **Find Your Steam Cookies:** <sub>_[[image](https://i.imgur.com/rwQIV1x.png)]_</sub>
