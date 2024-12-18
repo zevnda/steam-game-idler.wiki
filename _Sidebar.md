@@ -3,8 +3,8 @@
 - [Home](https://github.com/probablyraging/steam-game-idler/wiki)
 - [Download and install](https://github.com/probablyraging/steam-game-idler/wiki/Download-and-install)
 - [Build it yourself](https://github.com/probablyraging/steam-game-idler/wiki/Build-it-yourself)
-- [FAQ](https://github.com/zevnda/steam-game-idler/wiki/faq)
 - [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials)
+- [FAQ](https://github.com/zevnda/steam-game-idler/wiki/faq)
 
 - [User interface](https://github.com/probablyraging/steam-game-idler/wiki/User-interface)
   - [Welcome screen](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#welcome-screen)
