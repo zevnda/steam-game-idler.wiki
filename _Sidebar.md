@@ -17,7 +17,7 @@
   - [Achievement manager](https://github.com/probablyraging/steam-game-idler/wiki/Features#achievement-manager)
   - [Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Features#card-farming)
   - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Features#achievement-unlocker)
-  - [Auto idle](https://github.com/zevnda/steam-game-idler/wiki/Features#auto-idle)
+  - [Auto game idle](https://github.com/zevnda/steam-game-idler/wiki/Features#auto-game-idle)
 
 - [Settings](https://github.com/probablyraging/steam-game-idler/wiki/Settings)
   - [General](https://github.com/probablyraging/steam-game-idler/wiki/Settings#general)
