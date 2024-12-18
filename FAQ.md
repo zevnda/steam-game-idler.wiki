@@ -44,6 +44,16 @@
 ### Card Farming
 
 <details>
+<summary><b>Why am I getting 'Incorrect credentials' when saving my Steam credentials/cookies</b></summary>
+
+> There could be a few reasons for this:
+> - You have entered the incorrect cookies. Follow the steps found in the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section
+> - Steam accounts with [Family View](https://store.steampowered.com/parental/) _(parental restrictions)_ enabled will also have a `steamParental` cookie that needs to be saved in SGI's settings
+> - In some cases, Steam accounts might have a `steamMachineAuth` cookie that needs to be saved in SGI's settings
+
+</details>
+
+<details>
 <summary><b>Why am I not getting any card drops?</b></summary>
 
 > - New accounts, accounts with recently refunded games, or accounts with [other restrictions](https://help.steampowered.com/en/faqs/view/71D3-35C2-AD96-AA3A) might experience a delay of up to 3 hours before receiving their first card drop, or even no card drops at all.
@@ -57,7 +67,7 @@
 <details>
 <summary><b>How long does it take for cards to drop?</b></summary>
 
-> Card drop timers can be different for every game. They are set by the developer and can vary from 15 minutes to 1 hour.
+> Card drop timers can be different for every game. The developer sets them and they can vary from 15 minutes to 1 hour.
 </details>
 
 <details>
