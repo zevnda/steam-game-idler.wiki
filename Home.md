@@ -29,4 +29,3 @@
   - [Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Settings#card-farming)
   - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Settings#achievement-unlocker)
   - [Logs](https://github.com/probablyraging/steam-game-idler/wiki/Settings#logs)
-  - [Steam credentials](https://github.com/probablyraging/steam-game-idler/wiki/Settings#steam-credentials)
