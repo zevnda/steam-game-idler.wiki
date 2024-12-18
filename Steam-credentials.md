@@ -1,5 +1,3 @@
-# Steam credentials
-
 > [!Important]
 > Do not share these credentials with anyone
 >
