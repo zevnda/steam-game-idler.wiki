@@ -78,7 +78,7 @@ This will display logs regarding certain features of SGI, such as changes to set
    - Navigate to `Application` _(or `Storage`)_
    - Under `Cookies`, select the Steam Community website
    - Locate the `values` for both `sessionid` and `steamLoginSecure`
-      - If you have either a `steamParental` and/or `steamMachineAuth` cookies, you will need these `values` as well
+      - If you have either a `steamParental` and/or `steamMachineAuth` cookie, you will need these `values` as well
 
 3. **Add Credentials to Steam Game Idler:** <sub>_[[image](https://i.imgur.com/QB3oJIn.png)]_</sub>
    - Open Steam Game Idler and go to `settings > card farming`
