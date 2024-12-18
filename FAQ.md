@@ -44,18 +44,15 @@
 ### Card Farming
 
 <details>
-<summary><b>Why am I getting 'Incorrect credentials' when saving my Steam credentials/cookies</b></summary>
+<summary><b>What are trading cards and how do they work?</b></summary>
 
-> There could be a few reasons for this:
-> - You have entered the incorrect cookies. Follow the steps found in the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section
-> - Steam accounts with [Family View](https://store.steampowered.com/parental/) _(parental restrictions)_ enabled will also have a `steamParental` cookie that needs to be saved in SGI's settings
-> - In some cases, Steam accounts might have a `steamMachineAuth` cookie that needs to be saved in SGI's settings
-
+> This is covered in great detail in [Steam's Trading Cards FAQ](https://steamcommunity.com/tradingcards/faq).
 </details>
 
 <details>
 <summary><b>Why am I not getting any card drops?</b></summary>
 
+> - You can only receive a limited amount of card drops per game, check "How do I know if my games have card drops remaining?" below for more information.
 > - New accounts, accounts with recently refunded games, or accounts with [other restrictions](https://help.steampowered.com/en/faqs/view/71D3-35C2-AD96-AA3A) might experience a delay of up to 3 hours before receiving their first card drop, or even no card drops at all.
 > - You must be connected to the internet and signed in to the Steam desktop app.
 > - Free-to-play (F2P) games typically require in-game purchases to drop cards.
@@ -65,18 +62,27 @@
 </details>
 
 <details>
-<summary><b>How long does it take for cards to drop?</b></summary>
-
-> Card drop timers can be different for every game. The developer sets them and they can vary from 15 minutes to 1 hour.
-</details>
-
-<details>
 <summary><b>How do I know if my games have card drops remaining?</b></summary>
 
 > 1. Go to our Steam profile
 > 2. Click on 'Badges'
 > 3. Scroll down, or press `CTRL + F` to search for the game's title
 > 4. In the top-right of the game card, you will see either `X card drops remaining` or `no card drops remaining`
+</details>
+
+<details>
+<summary><b>How long does it take for cards to drop?</b></summary>
+
+> Card drop timers can be different for every game. The developer sets them and they can vary from 15 minutes to 1 hour.
+</details>
+
+<details>
+<summary><b>Why am I getting 'Incorrect credentials' when saving my Steam credentials/cookies</b></summary>
+
+> There could be a few reasons for this:
+> - You have entered the incorrect cookies. Follow the steps found in the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section
+> - Steam accounts with [Family View](https://store.steampowered.com/parental/) _(parental restrictions)_ enabled will also have a `steamParental` cookie that needs to be saved in SGI's settings
+> - In some cases, Steam accounts might have a `steamMachineAuth` cookie that needs to be saved in SGI's settings
 </details>
 
 ### Achievement Unlocker
