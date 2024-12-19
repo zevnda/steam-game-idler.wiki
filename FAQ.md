@@ -77,9 +77,8 @@
 </details>
 
 <details>
-<summary><b>Why am I getting 'Incorrect credentials' when saving my Steam credentials/cookies</b></summary>
+<summary><b>Why am I getting 'Incorrect card farming credentials' when saving my Steam credentials/cookies</b></summary>
 
-> There could be a few reasons for this:
 > - You have entered the incorrect cookies. Follow the steps found in the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section
 > - Steam accounts with [Family View](https://store.steampowered.com/parental/) _(parental restrictions)_ enabled will also have a `steamParental` cookie that needs to be saved in SGI's settings
 > - In some cases, Steam accounts might have a `steamMachineAuth` cookie that needs to be saved in SGI's settings
