@@ -27,7 +27,7 @@
 > 7. Click "OK" to save the changes
 </details>
 
-### Idling Games
+### Idling Games (Auto & Manual)
 
 <details>
 <summary><b>Can I idle in-game items?</b></summary>
@@ -84,7 +84,7 @@
 > - In some cases, Steam accounts might have a `steamMachineAuth` cookie that needs to be saved in SGI's settings
 </details>
 
-### Achievement Unlocker
+### Achievement Unlocker (Auto & Manual)
 
 <details>
 <summary><b>Why can't I unlock achievements for a specific game?</b></summary>
@@ -93,7 +93,7 @@
 </details>
 
 <details>
-<summary><b>Why do I see "No achievements found" on the game's achievement manager screen?</b></summary>
+<summary><b>Why do I see "No achievements found" and "No statistics found" on the game's achievement manager screen?</b></summary>
 
 > - The game you are trying to view achievements for does not have any achievements.
 > - Your 'Game Details' are set to private in your Steam profile settings.
