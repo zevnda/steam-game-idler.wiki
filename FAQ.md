@@ -93,8 +93,8 @@
 </details>
 
 <details>
-<summary><b>Why are there no achievements on the game's achievement manager screen?</b></summary>
+<summary><b>Why do I see "No achievements found" on the game's achievement manager screen?</b></summary>
 
-> - The game you are trying to view achievements for does not have any achievements .
+> - The game you are trying to view achievements for does not have any achievements.
 > - Your 'Game Details' are set to private in your Steam profile settings.
 </details>
