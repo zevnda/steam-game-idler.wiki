@@ -77,7 +77,7 @@
 </details>
 
 <details>
-<summary><b>Why am I getting 'Incorrect card farming credentials' when saving my Steam credentials/cookies</b></summary>
+<summary><b>Why am I getting 'Incorrect card farming credentials' when saving my Steam credentials/cookies?</b></summary>
 
 > - You have entered the incorrect cookies. Follow the steps found in the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section
 > - Steam accounts with [Family View](https://store.steampowered.com/parental/) _(parental restrictions)_ enabled will also have a `steamParental` cookie that needs to be saved in SGI's settings
@@ -90,4 +90,11 @@
 <summary><b>Why can't I unlock achievements for a specific game?</b></summary>
 
 > While most achievements for most games can be unlocked with SGI, some can't be. Some achievements are tied to in-game statistics, and simply unlocking the achievement through SGI might not work. In some cases, you can manually edit the achievement's statistics in the `statistics` tab, and in other cases you have to physically complete an in-game activity for the achievement to be unlocked.
+</details>
+
+<details>
+<summary><b>Why are there no achievements on the game's achievement manager screen?</b></summary>
+
+> - The game you are trying to view achievements for does not have any achievements .
+> - Your 'Game Details' are set to private in your Steam profile settings.
 </details>
