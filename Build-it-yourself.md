@@ -1,7 +1,7 @@
 ## Prerequisites
-- Node.js >= 18.0
-- Rust and Cargo
-- Visual Studio Build Tools and .NET SDK with MSBuild >= 14.0
+- [Node.js](https://nodejs.org/en/download/prebuilt-installer) >= 18.0
+- [Rustup](https://www.rust-lang.org/tools/install)
+- [Visual Studio Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) with .NET SDK and MSBuild >= 14.0
 
 ## Steps
 1. **Clone:** 
