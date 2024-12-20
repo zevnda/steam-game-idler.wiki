@@ -12,9 +12,11 @@
    - `msbuild ./libs/steam-utility/SteamUtility.csproj`
      - Outputs to `/src-tauri/libs/`
 4. **Create env files:**
-   - Create a `.env.dev` and `.env.prod` file in the root of the project
-   - Add a `KEY` variable containing your [Steam Web API Key](https://steamcommunity.com/dev/apikey) to both files
-   - Example `KEY=C64E0*********788ED`
+   - Create a `.env.dev`, `.env.prod` and `.env.local` file in the root of the project
+   - Add a `KEY` variable containing your [Steam Web API Key](https://steamcommunity.com/dev/apikey) to both `.env.dev` and `.env.prod` files
+     - Example `KEY=C64E0*********788ED`
+   - Add a `MONGO_SRV` variable containing your MongoDB SRV string to both `.env.dev` and `.env.prod` files
+     - Example `MONGO_SRV=mongodb+srv://<user>:<password>@<database>.mongodb.net/`
 5. **Build app:**
    - `npm run tauri build`
      - Outputs to `/src-tauri/target/release/bundle/`
