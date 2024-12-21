@@ -3,9 +3,9 @@
 <details>
 <summary><b>Why am I seeing "No Steam users found" on the login screen?</b></summary>
 
-> - The Steam desktop app needs to be installed and running
-> - You need to be logged in to at least 1 account
-> - SGI failed to find the install directory for Steam. Try reinstalling Steam in the default location *(C:\Program Files (x86)\Steam)*
+> - The Steam desktop app needs to be installed
+> - You need to be signed in to at least 1 Steam account on the Steam desktop app
+> - SGI failed to find the install directory for Steam. Try reinstalling Steam in its default location *(C:\Program Files (x86)\Steam)*
 </details>
 
 <details>
