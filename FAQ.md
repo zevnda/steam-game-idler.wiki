@@ -1,6 +1,6 @@
 ### General
 
-<details>
+<details id="#cunt">
 <summary><b>Why am I seeing "No Steam users found" on the login screen?</b></summary>
 
 > - The Steam desktop app needs to be installed and running
