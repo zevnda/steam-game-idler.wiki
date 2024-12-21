@@ -1,5 +1,9 @@
 ## Welcome screen
-When you first launch SGI you will be greeted by the `welcome screen`. To proceed, make sure the Steam desktop app is running and you are signed in to your account, then click `Continue` to proceed to the [`dashboard`](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#dashboard)
+When you first launch SGI you will be greeted by the `welcome screen`.
+
+To proceed, make sure you have the Steam desktop app installed and you are signed in to at least 1 Steam account. You will see a list of available Steam accounts to choose from. Choose an account to proceed to the [`dashboard`](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#dashboard).
+
+If you are signed in to multiple accounts on Steam, they will appear in the list.
 
 ## Dashboard
 Once on the `dashboard` you will see all of the following:
