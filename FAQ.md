@@ -1,6 +1,14 @@
 ### General
 
 <details>
+<summary><b>Why am I seeing "No Steam users found" on the login screen?</b></summary>
+
+> - The Steam desktop app needs to be installed and running
+> - You need to be logged in to at least 1 account
+> - SGI failed to find the install directory for Steam. Try reinstalling Steam in the default location *(C:\Program Files (x86)\Steam)*
+</details>
+
+<details>
 <summary><b>Can I get banned for using SGI?</b></summary>
 
 > No, SGI uses Steam's official API and interacts with Steam just like normal gaming activity.
