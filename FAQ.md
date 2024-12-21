@@ -1,7 +1,7 @@
 ### General
 
 <details>
-<summary id="#cunt"><b>Why am I seeing "No Steam users found" on the login screen?</b></summary>
+<summary><b>Why am I seeing "No Steam users found" on the login screen?</b></summary>
 
 > - The Steam desktop app needs to be installed and running
 > - You need to be logged in to at least 1 account
