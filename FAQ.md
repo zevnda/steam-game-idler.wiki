@@ -58,6 +58,14 @@
 </details>
 
 <details>
+<summary><b>Why am I seeing "Incorrect card farming credentials" when saving my Steam credentials/cookies?</b></summary>
+
+> - You have entered the incorrect cookies. Follow the steps found in the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section
+> - Steam accounts with [Family View](https://store.steampowered.com/parental/) _(parental restrictions)_ enabled will also have a `steamParental` cookie that needs to be saved in SGI's settings
+> - In some cases, Steam accounts might have a `steamMachineAuth` cookie that needs to be saved in SGI's settings
+</details>
+
+<details>
 <summary><b>What are trading cards and how do they work?</b></summary>
 
 > This is covered in great detail in [Steam's Trading Cards FAQ](https://steamcommunity.com/tradingcards/faq).
@@ -88,14 +96,6 @@
 <summary><b>How long does it take for cards to drop?</b></summary>
 
 > Card drop timers can be different for every game. The developer sets them and they can vary from 15 minutes to 1 hour.
-</details>
-
-<details>
-<summary><b>Why am I getting 'Incorrect card farming credentials' when saving my Steam credentials/cookies?</b></summary>
-
-> - You have entered the incorrect cookies. Follow the steps found in the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section
-> - Steam accounts with [Family View](https://store.steampowered.com/parental/) _(parental restrictions)_ enabled will also have a `steamParental` cookie that needs to be saved in SGI's settings
-> - In some cases, Steam accounts might have a `steamMachineAuth` cookie that needs to be saved in SGI's settings
 </details>
 
 ### Achievement Unlocker (Auto & Manual)
