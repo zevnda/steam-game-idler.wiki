@@ -52,6 +52,12 @@
 ### Card Farming
 
 <details>
+<summary><b>Why am I seeing "Account mismatch" when saving my Steam credentials/cookies?</b></summary>
+
+> There is a mismatch between the account you are logged in to SGI as, and the account you are trying to log in to Card Farming with.
+</details>
+
+<details>
 <summary><b>What are trading cards and how do they work?</b></summary>
 
 > This is covered in great detail in [Steam's Trading Cards FAQ](https://steamcommunity.com/tradingcards/faq).
