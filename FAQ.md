@@ -30,7 +30,7 @@
 ### Error Messages
 
 <details>
-<summary><b>Why am I seeing "No Steam users found" on the login screen?</b></summary>
+<summary><b>"No Steam users found"</b></summary>
 
 > - The Steam desktop app needs to be installed
 > - You need to be signed in to at least 1 Steam account on the Steam desktop app
@@ -38,7 +38,7 @@
 </details>
 
 <details>
-<summary><b>Why am I seeing "Are you logged in to the correct account?"?</b></summary>
+<summary><b>"Are you logged in to the correct account?"</b></summary>
 
 > The account you are signed in to the Steam desktop app with, and the account you are logged in to SGI with are not the same.
 >
@@ -46,13 +46,13 @@
 </details>
 
 <details>
-<summary><b>Why am I seeing "Account mismatch"?</b></summary>
+<summary><b>"Account mismatch"</b></summary>
 
 > There is a mismatch between the account you are logged in to SGI as, and the account you are trying to log in to Card Farming with.
 </details>
 
 <details>
-<summary><b>Why am I seeing "Incorrect card farming credentials"?</b></summary>
+<summary><b>"Incorrect card farming credentials"</b></summary>
 
 > - You have entered the incorrect cookies. Follow the steps found in the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section
 > - Steam accounts with [Family View](https://store.steampowered.com/parental/) _(parental restrictions)_ enabled will also have a `steamParental` cookie that needs to be saved in SGI's settings
@@ -60,13 +60,13 @@
 </details>
 
 <details>
-<summary><b>Why am I seeing "Missing credentials in setting"?</b></summary>
+<summary><b>"Missing credentials in setting"</b></summary>
 
 > SGI requires your Steam community credentials for the account you plan to farm cards on in order to see if games in your library have card drops remaining or not. Read the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section for more information
 </details>
 
 <details>
-<summary><b>Why am I seeing "Steam credentials need to be updated"?</b></summary>
+<summary><b>"Steam credentials need to be updated"</b></summary>
 
 > From time to time the cookies you supply to SGI will expire for a number of reason and they will need to be updated. Read the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section for more information
 </details>
