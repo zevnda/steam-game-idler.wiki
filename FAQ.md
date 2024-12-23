@@ -9,7 +9,7 @@
 </details>
 
 <details>
-<summary><b>Why am I seeing an "Are you signed in to the correct account?" error message?</b></summary>
+<summary><b>Why am I seeing an "Are you logged in to the correct account?" error message?</b></summary>
 
 > The account you are signed in to the Steam desktop app and the account you are logged in to SGI with are not the same.
 >
