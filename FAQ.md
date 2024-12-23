@@ -9,6 +9,14 @@
 </details>
 
 <details>
+<summary><b>Why am I seeing an "Are you signed in to the correct account?" error message?</b></summary>
+
+> The account you are signed in to the Steam desktop app and the account you are logged in to SGI with are not the same.
+>
+> This error occurs when trying to use features such as idling games, loading achievements, etc..
+</details>
+
+<details>
 <summary><b>Can I get banned for using SGI?</b></summary>
 
 > No, SGI uses Steam's official API and interacts with Steam just like normal gaming activity.
