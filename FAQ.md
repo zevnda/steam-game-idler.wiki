@@ -1,22 +1,6 @@
 ### General
 
 <details>
-<summary><b>Why am I seeing "No Steam users found" on the login screen?</b></summary>
-
-> - The Steam desktop app needs to be installed
-> - You need to be signed in to at least 1 Steam account on the Steam desktop app
-> - SGI failed to find the install directory for Steam. Try reinstalling Steam in its default location *(C:\Program Files (x86)\Steam)*
-</details>
-
-<details>
-<summary><b>Why am I seeing "Are you logged in to the correct account?"?</b></summary>
-
-> The account you are signed in to the Steam desktop app with, and the account you are logged in to SGI with are not the same.
->
-> This error occurs when trying to use features such as idling games, loading achievements, etc..
-</details>
-
-<details>
 <summary><b>Can I get banned for using SGI?</b></summary>
 
 > No, SGI uses Steam's official API and interacts with Steam just like normal gaming activity.
@@ -43,21 +27,23 @@
 > 7. Click "OK" to save the changes
 </details>
 
-### Idling Games (Auto & Manual)
+### Common Errors
 
 <details>
-<summary><b>Can I idle in-game items?</b></summary>
+<summary><b>Why am I seeing "No Steam users found" on the login screen?</b></summary>
 
-> No. SGI cannot idle in-game items as it doesn't run an instance of the game. A feature like this could also be seen as exploiting in most game's ToS.
+> - The Steam desktop app needs to be installed
+> - You need to be signed in to at least 1 Steam account on the Steam desktop app
+> - SGI failed to find the install directory for Steam. Try reinstalling Steam in its default location *(C:\Program Files (x86)\Steam)*
 </details>
 
 <details>
-<summary><b>How many games can I idle simultaneously?</b></summary>
+<summary><b>Why am I seeing "Are you logged in to the correct account?"?</b></summary>
 
-> You can idle a max of 32 games simultaneously. This is the same limit used when farming cards.
+> The account you are signed in to the Steam desktop app with, and the account you are logged in to SGI with are not the same.
+>
+> This error occurs when trying to use features such as idling games, loading achievements, etc..
 </details>
-
-### Card Farming
 
 <details>
 <summary><b>Why am I seeing "Account mismatch"?</b></summary>
@@ -84,6 +70,22 @@
 
 > From time to time the cookies you supply to SGI will expire for a number of reason and they will need to be updated. Read the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section for more information
 </details>
+
+### Idling Games (Auto & Manual)
+
+<details>
+<summary><b>Can I idle in-game items?</b></summary>
+
+> No. SGI cannot idle in-game items as it doesn't run an instance of the game. A feature like this could also be seen as exploiting in most game's ToS.
+</details>
+
+<details>
+<summary><b>How many games can I idle simultaneously?</b></summary>
+
+> You can idle a max of 32 games simultaneously. This is the same limit used when farming cards.
+</details>
+
+### Card Farming
 
 <details>
 <summary><b>What are trading cards and how do they work?</b></summary>
