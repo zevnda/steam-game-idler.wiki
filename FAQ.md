@@ -9,7 +9,7 @@
 </details>
 
 <details>
-<summary><b>Why am I seeing an "Are you logged in to the correct account?" error message?</b></summary>
+<summary><b>Why am I seeing "Are you logged in to the correct account?"?</b></summary>
 
 > The account you are signed in to the Steam desktop app with, and the account you are logged in to SGI with are not the same.
 >
@@ -60,17 +60,29 @@
 ### Card Farming
 
 <details>
-<summary><b>Why am I seeing "Account mismatch" when saving my Steam credentials/cookies?</b></summary>
+<summary><b>Why am I seeing "Account mismatch"?</b></summary>
 
 > There is a mismatch between the account you are logged in to SGI as, and the account you are trying to log in to Card Farming with.
 </details>
 
 <details>
-<summary><b>Why am I seeing "Incorrect card farming credentials" when saving my Steam credentials/cookies?</b></summary>
+<summary><b>Why am I seeing "Incorrect card farming credentials"?</b></summary>
 
 > - You have entered the incorrect cookies. Follow the steps found in the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section
 > - Steam accounts with [Family View](https://store.steampowered.com/parental/) _(parental restrictions)_ enabled will also have a `steamParental` cookie that needs to be saved in SGI's settings
 > - In some cases, Steam accounts might have a `steamMachineAuth` cookie that needs to be saved in SGI's settings
+</details>
+
+<details>
+<summary><b>Why am I seeing "Missing credentials in setting"?</b></summary>
+
+> SGI requires your Steam community credentials for the account you plan to farm cards on in order to see if games in your library have card drops remaining or not. Read the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section for more information
+</details>
+
+<details>
+<summary><b>Why am I seeing "Steam credentials need to be updated"?</b></summary>
+
+> From time to time the cookies you supply to SGI will expire for a number of reason and they will need to be updated. Read the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section for more information
 </details>
 
 <details>
