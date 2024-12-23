@@ -27,7 +27,7 @@
 > 7. Click "OK" to save the changes
 </details>
 
-### Errors Messages
+### Error Messages
 
 <details>
 <summary><b>Why am I seeing "No Steam users found" on the login screen?</b></summary>
