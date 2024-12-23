@@ -44,6 +44,12 @@
 </details>
 
 <details>
+<summary><b>"Enable the "All games" setting or add some games to your card farming list"</b></summary>
+
+> Your `card farming` list is empty. You either need to add games to the list by following [these steps](https://github.com/zevnda/steam-game-idler/wiki/Features#card-farming), or enable to `all games` setting in `settings > card farming`
+</details>
+
+<details>
 <summary><b>"Are you logged in to the correct account?"</b></summary>
 
 > The account you are signed in to the Steam desktop app with, and the account you are logged in to SGI with are not the same.
@@ -54,7 +60,7 @@
 <details>
 <summary><b>"Account mismatch"</b></summary>
 
-> There is a mismatch between the account you are logged in to SGI as, and the account you are trying to log in to Card Farming with.
+> There is a mismatch between the account you are logged in to SGI as, and the account you are trying to log in to `card farming` with.
 </details>
 
 <details>
