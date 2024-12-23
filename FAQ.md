@@ -11,7 +11,7 @@
 <details>
 <summary><b>Why am I seeing an "Are you logged in to the correct account?" error message?</b></summary>
 
-> The account you are signed in to the Steam desktop app and the account you are logged in to SGI with are not the same.
+> The account you are signed in to the Steam desktop app with, and the account you are logged in to SGI with are not the same.
 >
 > This error occurs when trying to use features such as idling games, loading achievements, etc..
 </details>
