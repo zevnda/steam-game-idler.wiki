@@ -30,6 +30,12 @@
 ### Error Messages
 
 <details>
+<summary><b>"Steam is not running"</b></summary>
+
+> Most core features of SGI require the Steam desktop app to be running, and for you to be signed in to an account.
+</details>
+
+<details>
 <summary><b>"No Steam users found"</b></summary>
 
 > - The Steam desktop app needs to be installed
