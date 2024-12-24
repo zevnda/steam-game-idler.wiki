@@ -50,6 +50,12 @@
 </details>
 
 <details>
+<summary><b>"There are no games in your achievement unlocker list"</b></summary>
+
+> Your `achievement unlocker` list is empty. You can add games to your list by following [these steps](https://github.com/zevnda/steam-game-idler/wiki/Features#achievement-unlocker)
+</details>
+
+<details>
 <summary><b>"Are you logged in to the correct account?"</b></summary>
 
 > The account you are signed in to the Steam desktop app with, and the account you are logged in to SGI with are not the same.
@@ -120,7 +126,7 @@
 <details>
 <summary><b>How do I know if my games have card drops remaining?</b></summary>
 
-> 1. Go to our Steam profile
+> 1. Go to your Steam profile
 > 2. Click on 'Badges'
 > 3. Scroll down, or press `CTRL + F` to search for the game's title
 > 4. In the top-right of the game card, you will see either `X card drops remaining` or `no card drops remaining`
