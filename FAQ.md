@@ -32,7 +32,7 @@
 <details>
 <summary><b>"Steam is not running"</b></summary>
 
-> Most core features of SGI require the Steam desktop app to be running, and for you to be signed in to an account.
+> Most core features of SGI require the Steam desktop app to be running, and for you to be signed in to the same account you are currently logged in to SGI with.
 </details>
 
 <details>
@@ -46,7 +46,7 @@
 <details>
 <summary><b>"Enable the "All games" setting or add some games to your card farming list"</b></summary>
 
-> Your `card farming` list is empty. You either need to add games to the list by following [these steps](https://github.com/zevnda/steam-game-idler/wiki/Features#card-farming), or enable to `all games` setting in `settings > card farming`
+> Your `card farming` list is empty. You either need to add games to the list by following [these steps](https://github.com/zevnda/steam-game-idler/wiki/Features#card-farming), or enable the `all games` setting in `settings > card farming`
 </details>
 
 <details>
@@ -54,13 +54,13 @@
 
 > The account you are signed in to the Steam desktop app with, and the account you are logged in to SGI with are not the same.
 >
-> This error occurs when trying to use features such as idling games, loading achievements, etc..
+> This error occurs when trying to use features such as idling games, view/locking/unlocking achievements, etc..
 </details>
 
 <details>
-<summary><b>"Account mismatch"</b></summary>
+<summary><b>"Account mismatch between Steam and SGI"</b></summary>
 
-> There is a mismatch between the account you are logged in to SGI as, and the account you are trying to log in to `card farming` with.
+> There is a mismatch between the Steam account you are logged in to SGI with, and the Steam account you are trying to log in to `card farming` with.
 </details>
 
 <details>
