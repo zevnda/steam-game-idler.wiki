@@ -43,8 +43,11 @@ The `games list` contains the following;
      - The title and other information for the current page
    - **Add a game button:**
      - Add games that you do not own, but have in your Steam library, such as family shared games
-   - **Automated button:**
+   - **Automate buttons:**
      - Start automated features such as `card farming` and `achievement unlocker`
+   - **Remove all button:**
+     - Removes all games from the current list
+     - Visible when viewing the custom lists
    - **Sort menu:**
      - Sort the games list by a variety of filters
 
