@@ -59,5 +59,5 @@ The `games list` contains the following;
    - **Achievement manager button**:
      - View the hovered game's achievement manager screen
    - **Drop down menu:**
-     - Displays more options, such as, adding/removing the hovered game to/from your `favorites`, `card farming`, and `achievement unlocker` lists
+     - Displays more options, such as, [game specific settings](https://github.com/probablyraging/steam-game-idler/wiki/Settings#game-settings), adding/removing the hovered game to/from your `favorites`, `card farming`, and `achievement unlocker` lists
    - Check the [features](https://github.com/probablyraging/steam-game-idler/wiki/Features) section for a detailed breakdown of these features
