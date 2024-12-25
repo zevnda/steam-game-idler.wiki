@@ -39,7 +39,7 @@
    - All games in your library with 1 or more card drops remaining will be farmed
 
 3. **Steam credentials:**
-   - SGI requires your Steam community credentials for the account you plan to farm cards on in order to see if games in your library have card drops remaining or not
+   - SGI requires your Steam community credentials for the account you plan to farm cards on to see if games in your library have card drops remaining or not
      - Read the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section on how to find them
 
 ## Achievement unlocker
