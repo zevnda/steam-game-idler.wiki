@@ -26,7 +26,7 @@
 
 3. **Add Credentials to SGI:** <sub>_[[image](https://i.imgur.com/QB3oJIn.png)]_</sub>
    - Open SGI and go to `settings > card farming`
-   - Paste your credentials in to the appropriate fields and click `Save`
+   - Paste your credentials into the appropriate fields and click `Save`
 
 5. **Verify Success:**
    - Once you click `Save` you should see a `Logged in as [Steam username]` message appear
