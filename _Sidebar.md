@@ -25,3 +25,4 @@
   - [Card farming](https://github.com/probablyraging/steam-game-idler/wiki/Settings#card-farming)
   - [Achievement unlocker](https://github.com/probablyraging/steam-game-idler/wiki/Settings#achievement-unlocker)
   - [Logs](https://github.com/probablyraging/steam-game-idler/wiki/Settings#logs)
+  - [Game settings](https://github.com/zevnda/steam-game-idler/wiki/Settings#game-settings)
