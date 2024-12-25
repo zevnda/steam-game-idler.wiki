@@ -61,7 +61,7 @@
 This will display logs regarding certain features of SGI, such as changes to settings, tasks performed during automation, and errors. If you have any issues while using SGI, check these logs as they may display information regarding the issue
 
 ## Game settings
-Game specific settings can be found by hovering over a `game card` in the `games list` and clicking the `⋮` button (3 vertical dots) to show the `game card menu`, then clicking `game settings`
+Game specific settings can be found by hovering over a `game card` in the `games list` and clicking the `⋮` _(3 vertical dots)_ button to show the `game card menu`, then clicking `game settings`
 
 1. **Max idle time (minutes):**
    - Set the maximum amount of time (in minutes) this game should be idled for. SGI will stop idling this game when the time limit is reached
