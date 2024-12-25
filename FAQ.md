@@ -15,7 +15,7 @@
 <details>
 <summary><b>What is the "Do you want to allow public/private networks to access this app" message when I first launched SGI?</b></summary>
 
-> SGI needs to handle multiple inbound/outbound HTTP requests to fetch data from Steam and so on. For SGI to function correctly you will need to accept this prompt.
+> SGI needs to handle multiple inbound/outbound HTTP requests to fetch data from Steam. For SGI to function correctly you will need to accept this prompt.
 
 > If you declined the prompt already, you will need to add SGI as an allowed app in Windows Defender Firewall:
 > 1. Open the Windows Control Panel
@@ -32,7 +32,7 @@
 <details>
 <summary><b>"Steam is not running"</b></summary>
 
-> Most core features of SGI require the Steam desktop app to be running, and for you to be signed in to the same account you are currently logged in to SGI with.
+> Most core features of SGI require the Steam desktop app to be running, and you must be signed in to the same account you are currently logged in to SGI with.
 </details>
 
 <details>
@@ -60,7 +60,7 @@
 
 > The account you are signed in to the Steam desktop app with, and the account you are logged in to SGI with are not the same.
 >
-> This error occurs when trying to use features such as idling games, locking/unlocking achievements, etc..
+> This error occurs when using features such as idling games, locking/unlocking achievements, etc.
 </details>
 
 <details>
@@ -80,13 +80,13 @@
 <details>
 <summary><b>"Missing credentials in setting"</b></summary>
 
-> SGI requires your Steam community credentials for the account you plan to farm cards on in order to see if games in your library have card drops remaining or not. Read the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section for more information
+> SGI requires your Steam community credentials for the account you plan to farm cards on to see if games in your library have card drops remaining or not. Read the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section for more information
 </details>
 
 <details>
 <summary><b>"Steam credentials need to be updated"</b></summary>
 
-> From time to time the cookies you supply to SGI will expire for a number of reason and they will need to be updated. Read the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section for more information
+> From time to time the cookies you supply to SGI will expire for several reasons and they will need to be updated. Read the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section for more information
 </details>
 
 ### Idling Games (Auto & Manual)
