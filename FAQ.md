@@ -60,7 +60,7 @@
 
 > The account you are signed in to the Steam desktop app with, and the account you are logged in to SGI with are not the same.
 >
-> This error occurs when trying to use features such as idling games, view/locking/unlocking achievements, etc..
+> This error occurs when trying to use features such as idling games, locking/unlocking achievements, etc..
 </details>
 
 <details>
