@@ -32,7 +32,7 @@ Stop idling each games for 1 minute
 Start idling each game for 30 minutes
 Stop idling each games for 1 minute
 Start idling each game for 15 seconds (this is where the next set of cards should drop)
-Stop idling each games
+Stop idling each game
 -- REPEAT --
 ```
 <sub>_There is a three-hour wait before the first card drop for newer accounts, and accounts that have refunded a game recently_ <br>
