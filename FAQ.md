@@ -27,7 +27,7 @@
 > 7. Click "OK" to save the changes
 </details>
 
-## Error Messages
+## Error messages
 
 <details>
 <summary><b>"Steam is not running"</b></summary>
@@ -89,7 +89,7 @@
 > From time to time the cookies you supply to SGI will expire for several reasons and they will need to be updated. Read the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section for more information
 </details>
 
-## Idling Games (Auto & Manual)
+## Idling games (auto & manual)
 
 <details>
 <summary><b>Can I idle in-game items?</b></summary>
@@ -103,7 +103,7 @@
 > You can idle a max of 32 games simultaneously. This is the same limit used when farming cards.
 </details>
 
-## Card Farming
+## Farming cards
 
 <details>
 <summary><b>What are trading cards and how do they work?</b></summary>
@@ -138,12 +138,12 @@
 > Card drop timers can be different for every game. The developer sets them and they can vary from 15 minutes to 1 hour.
 </details>
 
-## Achievement Unlocker (Auto & Manual)
+## Unlocking & locking achievements (auto & manual)
 
 <details>
 <summary><b>Why can't I unlock achievements for a specific game?</b></summary>
 
-> While most achievements for most games can be unlocked with SGI, some can't be. Some achievements are tied to in-game statistics, and simply unlocking the achievement through SGI might not work. In some cases, you can manually edit the achievement's statistics in the `statistics` tab, and in other cases you have to physically complete an in-game activity for the achievement to be unlocked.
+> While most achievements for most games can be unlocked with SGI, some can't be. Some achievements are tied to in-game statistics, and simply unlocking the achievement through SGI might not work. In some cases, you can manually edit the achievement's statistics in the `statistics` tab, and in other cases, you have to physically complete an in-game activity for the achievement to be unlocked.
 </details>
 
 <details>
