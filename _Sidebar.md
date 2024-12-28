@@ -6,13 +6,6 @@
 - [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials)
 - [FAQ](https://github.com/zevnda/steam-game-idler/wiki/faq)
 
-- [User interface](https://github.com/probablyraging/steam-game-idler/wiki/User-interface)
-  - [Welcome screen](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#welcome-screen)
-  - [Dashboard](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#dashboard)
-  - [Header](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#header)
-  - [Sidebar](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#sidebar)
-  - [Games list](https://github.com/probablyraging/steam-game-idler/wiki/User-interface#games-list)
-
 - [Features](https://github.com/probablyraging/steam-game-idler/wiki/Features)
   - [Manual game idler](https://github.com/probablyraging/steam-game-idler/wiki/Features#manual-game-idler)
   - [Achievement manager](https://github.com/probablyraging/steam-game-idler/wiki/Features#achievement-manager)
