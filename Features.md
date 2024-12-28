@@ -39,6 +39,8 @@ If you chose the `all games with drops` option, follow these steps:
 
 You can add as many games to your `card farming` list as you like, though SGI can only farm cards for a maximum of 32 games simultaneously as Steam imposes this limit. Once a game has 0 card drops remaining it will be removed from the list and another game will start being farmed if there is one available.
 
+You can view the games that are currently in your `card farming list` by selecting `card farming` from the `drop-down sort menu` at the top of the `games list`.
+
 While `card farming` is active, you may notice `idle windows` starting and stopping occasionally. This is because SGI uses the following method to farm cards as fast as possible.
 
 ```
@@ -60,12 +62,14 @@ Automatic `achievement unlocker` will unlock your game's achievements in a way t
 
 1. From the `dashboard` click on the `games list` button _(game controller icon)_ in the `sidebar`
 2. Hover over the `game card` of the game you wish to unlock achievements for, and click on the `⋮` button _(3 vertical dots icon)_
-3. Click on the `add to achievement unlocker` option
+3. Click on the `add to achievement unlocker` option to add the game to your `achievement unlocker list`
 4. Click on the `achievement unlocker` button at the top of the `games list` to start
 
 You can add as many games to your `achievement unlocker` list as you like, but to remain looking legitimate, SGI will only unlock achievements for 1 game at a time. Once SGI finishes unlocking all available achievements for a game, it will move on to the next, until no games are remaining.
 
 If you wish to do so, you can run multiple instances of SGI to unlock achievements for multiple games simultaneously. You will need to pick which games to unlock achievements for for each instance.
+
+You can view the games that are currently in your `achievement unlocker list` by selecting `achievement unlocker` from the `drop-down sort menu` at the top of the `games list`.
 
 ## Auto game idle
 Games added to the `auto idle` list will be automatically idled when SGI is launched
