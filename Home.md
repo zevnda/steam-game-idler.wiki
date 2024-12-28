@@ -1,4 +1,4 @@
-> [!Note]
+> [!Tip]
 > Steam Game Idler is often referred to as `SGI` throughout this Wiki
 
 ### Table of contents
