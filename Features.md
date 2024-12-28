@@ -26,13 +26,13 @@ Automatic card farming simulates playing games to earn trading cards that can be
 5. You may notice `idle window` processes starting and stopping while `card farming` is active. This is because SGI uses the following tactic to farm cards as fast as possible
 ```
 Start idling each game for 5 minutes
-Stop idling all games for 1 minute
+Stop idling each games for 1 minute
 Start idling each game for 15 seconds (this is where the first set of cards should drop)
-Stop idling all games for 1 minute
+Stop idling each games for 1 minute
 Start idling each game for 30 minutes
-Stop idling all games for 1 minute
+Stop idling each games for 1 minute
 Start idling each game for 15 seconds (this is where the next set of cards should drop)
-Stop idling all games
+Stop idling each games
 -- REPEAT --
 ```
 <sub>_There is a three-hour wait before the first card drop for newer accounts, and accounts that have refunded a game recently_ <br>
