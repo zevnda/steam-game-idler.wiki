@@ -1,4 +1,4 @@
-### General
+## General
 
 <details>
 <summary><b>Can I get banned for using SGI?</b></summary>
@@ -27,7 +27,7 @@
 > 7. Click "OK" to save the changes
 </details>
 
-### Error Messages
+## Error Messages
 
 <details>
 <summary><b>"Steam is not running"</b></summary>
@@ -89,7 +89,7 @@
 > From time to time the cookies you supply to SGI will expire for several reasons and they will need to be updated. Read the [Steam credentials](https://github.com/zevnda/steam-game-idler/wiki/Steam-credentials) section for more information
 </details>
 
-### Idling Games (Auto & Manual)
+## Idling Games (Auto & Manual)
 
 <details>
 <summary><b>Can I idle in-game items?</b></summary>
@@ -103,7 +103,7 @@
 > You can idle a max of 32 games simultaneously. This is the same limit used when farming cards.
 </details>
 
-### Card Farming
+## Card Farming
 
 <details>
 <summary><b>What are trading cards and how do they work?</b></summary>
@@ -138,7 +138,7 @@
 > Card drop timers can be different for every game. The developer sets them and they can vary from 15 minutes to 1 hour.
 </details>
 
-### Achievement Unlocker (Auto & Manual)
+## Achievement Unlocker (Auto & Manual)
 
 <details>
 <summary><b>Why can't I unlock achievements for a specific game?</b></summary>
