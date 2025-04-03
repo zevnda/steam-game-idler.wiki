@@ -1,1 +1,1 @@
-Steam Game Idler Wiki has moved to https://steamgameidler.vercel.app/
+View the Steam Game Idler documentation at https://steamgameidler.vercel.app/
