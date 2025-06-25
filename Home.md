@@ -1,1 +1,1 @@
-View the Steam Game Idler documentation at https://steamgameidler.vercel.app/
+View the Steam Game Idler documentation at https://steamgameidler.com/
